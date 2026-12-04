@@ -166,39 +166,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4533054008,
-      "location": {
-        "name": "Dublin, IE"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5391313008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "266750",
-      "title": "Account Executive, Startups",
-      "company_name": "Anthropic",
-      "first_published": "2026-09-07T12:12:06-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5400138008",
       "data_compliance": [
         {
@@ -228,6 +195,39 @@
       "title": "Account Executive, Startups",
       "company_name": "Anthropic",
       "first_published": "2026-08-24T16:19:13-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4533054008,
+      "location": {
+        "name": "Dublin, IE"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5391313008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "266750",
+      "title": "Account Executive, Startups",
+      "company_name": "Anthropic",
+      "first_published": "2026-09-07T12:12:06-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -760,7 +760,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -771,9 +771,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 4548228008,
+      "internal_job_id": 4406311008,
       "location": {
-        "name": "Mumbai, India"
+        "name": "Tokyo, Japan"
       },
       "metadata": [
         {
@@ -783,12 +783,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5424310008,
+      "id": 5076109008,
       "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "267512",
+      "requisition_id": "12109",
       "title": "Applied AI Architect",
       "company_name": "Anthropic",
-      "first_published": "2026-09-21T03:22:45-04:00",
+      "first_published": "2026-01-22T19:50:45-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -826,6 +826,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4557752008,
+      "location": {
+        "name": "Bangalore, India"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5443882008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "REQ-26-0472-01",
+      "title": "Applied AI Architect",
+      "company_name": "Anthropic",
+      "first_published": "2026-10-08T01:01:57-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
       "data_compliance": [
         {
@@ -859,7 +892,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -870,9 +903,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 4406311008,
+      "internal_job_id": 4548228008,
       "location": {
-        "name": "Tokyo, Japan"
+        "name": "Mumbai, India"
       },
       "metadata": [
         {
@@ -882,45 +915,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5076109008,
+      "id": 5424310008,
       "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "12109",
+      "requisition_id": "267512",
       "title": "Applied AI Architect",
       "company_name": "Anthropic",
-      "first_published": "2026-01-22T19:50:45-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4557752008,
-      "location": {
-        "name": "Bangalore, India"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5443882008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0472-01",
-      "title": "Applied AI Architect",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-08T01:01:57-04:00",
+      "first_published": "2026-09-21T03:22:45-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1020,39 +1020,6 @@
       "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
       "company_name": "Anthropic",
       "first_published": "2026-11-03T15:54:35-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5446657008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4559116008,
-      "location": {
-        "name": "San Francisco, CA | New York City, NY"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5446657008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0511-01",
-      "title": "Applied AI Architect,  Beneficial Deployments (Life Sciences Community & Enablement)",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-07T16:42:31-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1288,39 +1255,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4569162008,
-      "location": {
-        "name": "Z\u00fcrich, CH"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5466640008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0683-01",
-      "title": "Applied AI Architect, Industries",
-      "company_name": "Anthropic",
-      "first_published": "2026-11-24T08:12:53-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
       "data_compliance": [
         {
@@ -1350,6 +1284,39 @@
       "title": "Applied AI Architect, Industries",
       "company_name": "Anthropic",
       "first_published": "2026-11-18T05:25:06-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4569162008,
+      "location": {
+        "name": "Z\u00fcrich, CH"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5466640008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "REQ-26-0683-01",
+      "title": "Applied AI Architect, Industries",
+      "company_name": "Anthropic",
+      "first_published": "2026-11-24T08:12:53-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1387,39 +1354,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4532793008,
-      "location": {
-        "name": "Munich, Germany"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5390778008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "266624",
-      "title": "Applied AI Architect, Industries ",
-      "company_name": "Anthropic",
-      "first_published": "2026-08-17T03:32:40-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008",
       "data_compliance": [
         {
@@ -1449,6 +1383,39 @@
       "title": "Applied AI Architect, Industries ",
       "company_name": "Anthropic",
       "first_published": "2026-08-26T06:00:04-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4532793008,
+      "location": {
+        "name": "Munich, Germany"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5390778008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "266624",
+      "title": "Applied AI Architect, Industries ",
+      "company_name": "Anthropic",
+      "first_published": "2026-08-17T03:32:40-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1486,7 +1453,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1497,9 +1464,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 4559485008,
+      "internal_job_id": 4549634008,
       "location": {
-        "name": "Bangalore, India"
+        "name": "Munich, Germany"
       },
       "metadata": [
         {
@@ -1509,12 +1476,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5447368008,
+      "id": 5426933008,
       "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0514-01",
+      "requisition_id": "267563",
       "title": "Applied AI Architect, Partnerships",
       "company_name": "Anthropic",
-      "first_published": "2026-10-08T14:10:17-04:00",
+      "first_published": "2026-09-17T09:54:44-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1552,7 +1519,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1563,9 +1530,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 4549634008,
+      "internal_job_id": 4559485008,
       "location": {
-        "name": "Munich, Germany"
+        "name": "Bangalore, India"
       },
       "metadata": [
         {
@@ -1575,12 +1542,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5426933008,
+      "id": 5447368008,
       "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "267563",
+      "requisition_id": "REQ-26-0514-01",
       "title": "Applied AI Architect, Partnerships",
       "company_name": "Anthropic",
-      "first_published": "2026-09-17T09:54:44-04:00",
+      "first_published": "2026-10-08T14:10:17-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3301,39 +3268,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5462557008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4567032008,
-      "location": {
-        "name": "San Francisco, CA | New York City, NY | Seattle, WA"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5462557008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-1252-01",
-      "title": "Communications Manager, Claude Developer Platform",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-23T19:43:42-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5445577008",
       "data_compliance": [
         {
@@ -4060,39 +3994,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5449415008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4560465008,
-      "location": {
-        "name": "San Francisco, CA | New York City, NY"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5449415008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0542-01",
-      "title": "Customer Program Manager, Executive Briefings",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-16T16:21:34-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5463187008",
       "data_compliance": [
         {
@@ -4126,6 +4027,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5449415008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4560465008,
+      "location": {
+        "name": "San Francisco, CA | New York City, NY"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5449415008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "REQ-26-0542-01",
+      "title": "Customer Program Manager, Executive Briefings",
+      "company_name": "Anthropic",
+      "first_published": "2026-10-16T16:21:34-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5451376008",
       "data_compliance": [
         {
@@ -4155,39 +4089,6 @@
       "title": "Customer  Success Manager",
       "company_name": "Anthropic",
       "first_published": "2026-10-21T10:57:15-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5456491008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4563837008,
-      "location": {
-        "name": "Tokyo, Japan"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5456491008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0989-01",
-      "title": "Customer Success Manager",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-19T05:37:49-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4254,6 +4155,39 @@
       "title": "Customer Success Manager",
       "company_name": "Anthropic",
       "first_published": "2026-08-19T06:29:09-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5456491008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4563837008,
+      "location": {
+        "name": "Tokyo, Japan"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5456491008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "REQ-26-0989-01",
+      "title": "Customer Success Manager",
+      "company_name": "Anthropic",
+      "first_published": "2026-10-19T05:37:49-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4654,6 +4588,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5375371008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4525030008,
+      "location": {
+        "name": "London, UK"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5375371008,
+      "updated_at": "2026-12-03T15:48:02-05:00",
+      "requisition_id": "266412",
+      "title": "Data Center Electrical Engineer",
+      "company_name": "Anthropic",
+      "first_published": "2026-08-19T16:28:27-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5468392008",
       "data_compliance": [
         {
@@ -4914,105 +4881,6 @@
       "title": "Data Center Strategic Sourcing Lead - Construction",
       "company_name": "Anthropic",
       "first_published": "2026-11-02T22:33:12-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5450099008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4560806008,
-      "location": {
-        "name": "San Francisco, CA | New York City, NY"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5450099008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "PIP-267916",
-      "title": "Data Engineer, Billing & Payments",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-12T15:03:03-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5418610008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4545428008,
-      "location": {
-        "name": "San Francisco, CA | New York City, NY"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5418610008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "267341",
-      "title": "Data Engineer, GTM",
-      "company_name": "Anthropic",
-      "first_published": "2026-09-08T22:30:44-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5448481008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4560030008,
-      "location": {
-        "name": "San Francisco, CA | New York City, NY | Seattle, WA"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5448481008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "PIP-267899",
-      "title": "Data Engineer, Product",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-09T13:00:40-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6832,39 +6700,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5458064008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4564689008,
-      "location": {
-        "name": "Madrid, Spain"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5458064008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0615-01",
-      "title": "Enterprise Account Executive, Public Sector",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-29T09:41:13-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5458689008",
       "data_compliance": [
         {
@@ -6898,6 +6733,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5458064008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4564689008,
+      "location": {
+        "name": "Madrid, Spain"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5458064008,
+      "updated_at": "2026-12-03T17:13:57-05:00",
+      "requisition_id": "REQ-26-0615-01",
+      "title": "Enterprise Account Executive, Public Sector",
+      "company_name": "Anthropic",
+      "first_published": "2026-10-29T09:41:13-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5426621008",
       "data_compliance": [
         {
@@ -6927,6 +6795,39 @@
       "title": "Enterprise Account Executive, Public Sector, DACH",
       "company_name": "Anthropic",
       "first_published": "2026-09-17T10:40:34-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5385626008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4530243008,
+      "location": {
+        "name": "Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5385626008,
+      "updated_at": "2026-12-03T12:31:10-05:00",
+      "requisition_id": "PIP-266531",
+      "title": "Executive Services Program Manager",
+      "company_name": "Anthropic",
+      "first_published": "2026-08-12T18:17:01-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7195,7 +7096,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -7208,7 +7109,7 @@
       ],
       "internal_job_id": 4552810008,
       "location": {
-        "name": "London, UK"
+        "name": "Dublin, IE"
       },
       "metadata": [
         {
@@ -7218,12 +7119,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5433843008,
+      "id": 5437933008,
       "updated_at": "2026-12-01T13:29:50-05:00",
       "requisition_id": "267736",
       "title": "Finance & Strategy, Deal Strategy",
       "company_name": "Anthropic",
-      "first_published": "2026-09-25T09:01:07-04:00",
+      "first_published": "2026-09-29T12:23:31-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7261,7 +7162,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -7274,7 +7175,7 @@
       ],
       "internal_job_id": 4552810008,
       "location": {
-        "name": "Dublin, IE"
+        "name": "London, UK"
       },
       "metadata": [
         {
@@ -7284,12 +7185,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5437933008,
+      "id": 5433843008,
       "updated_at": "2026-12-01T13:29:50-05:00",
       "requisition_id": "267736",
       "title": "Finance & Strategy, Deal Strategy",
       "company_name": "Anthropic",
-      "first_published": "2026-09-29T12:23:31-04:00",
+      "first_published": "2026-09-25T09:01:07-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7323,39 +7224,6 @@
       "title": "Finance & Strategy, Deal Strategy - APAC",
       "company_name": "Anthropic",
       "first_published": "2026-10-09T12:15:08-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5386793008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4530825008,
-      "location": {
-        "name": "San Francisco, CA | New York City, NY"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5386793008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "266547",
-      "title": "Finance & Strategy, Deal Velocity",
-      "company_name": "Anthropic",
-      "first_published": "2026-08-11T18:02:26-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7459,39 +7327,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4547583008,
-      "location": {
-        "name": "London, UK"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5423029008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "267479",
-      "title": "Forward Deployed Engineer",
-      "company_name": "Anthropic",
-      "first_published": "2026-09-14T05:07:58-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
       "data_compliance": [
         {
@@ -7525,6 +7360,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4547583008,
+      "location": {
+        "name": "London, UK"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5423029008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "267479",
+      "title": "Forward Deployed Engineer",
+      "company_name": "Anthropic",
+      "first_published": "2026-09-14T05:07:58-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
       "data_compliance": [
         {
@@ -7554,6 +7422,39 @@
       "title": "Forward Deployed Engineer",
       "company_name": "Anthropic",
       "first_published": "2026-08-17T08:05:11-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4582979008,
+      "location": {
+        "name": "Tokyo, Japan"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5497409008,
+      "updated_at": "2026-12-04T02:36:03-05:00",
+      "requisition_id": "REQ-26-0876-01",
+      "title": "Forward Deployed  Engineer",
+      "company_name": "Anthropic",
+      "first_published": "2026-12-04T02:33:24-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7615,7 +7516,7 @@
         }
       ],
       "id": 5498373008,
-      "updated_at": "2026-12-02T18:23:31-05:00",
+      "updated_at": "2026-12-03T19:40:16-05:00",
       "requisition_id": "REQ-26-1783-01",
       "title": "Global Entity Expansion Lead",
       "company_name": "Anthropic",
@@ -7657,39 +7558,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5496887008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4582717008,
-      "location": {
-        "name": "Paris, France"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5496887008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-2023-01",
-      "title": "Google Cloud GTM Partnerships Lead",
-      "company_name": "Anthropic",
-      "first_published": "2026-12-01T12:06:42-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/4423394008",
       "data_compliance": [
         {
@@ -7723,39 +7591,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4408093008,
-      "location": {
-        "name": "New York City, NY; San Francisco, CA"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5079916008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "12172",
-      "title": "Growth Account Executive, Startups",
-      "company_name": "Anthropic",
-      "first_published": "2026-01-21T16:21:10-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5440799008",
       "data_compliance": [
         {
@@ -7785,6 +7620,39 @@
       "title": "Growth Account Executive, Startups",
       "company_name": "Anthropic",
       "first_published": "2026-10-01T06:48:58-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4408093008,
+      "location": {
+        "name": "New York City, NY; San Francisco, CA"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5079916008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "12172",
+      "title": "Growth Account Executive, Startups",
+      "company_name": "Anthropic",
+      "first_published": "2026-01-21T16:21:10-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8251,39 +8119,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5482207008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4576663008,
-      "location": {
-        "name": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5482207008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-L261837-02",
-      "title": "Head of PMO, Workplace",
-      "company_name": "Anthropic",
-      "first_published": "2026-11-16T20:27:33-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5416020008",
       "data_compliance": [
         {
@@ -8379,39 +8214,6 @@
       "title": "Head of Southern Europe & MEA, Applied AI",
       "company_name": "Anthropic",
       "first_published": "2026-10-19T11:48:55-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5419210008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4545719008,
-      "location": {
-        "name": "San Francisco, CA"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5419210008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "267355",
-      "title": "Head of Strategic Startups",
-      "company_name": "Anthropic",
-      "first_published": "2026-09-11T13:31:44-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8572,7 +8374,7 @@
         }
       ],
       "id": 5293104008,
-      "updated_at": "2026-12-02T15:43:11-05:00",
+      "updated_at": "2026-12-03T09:23:18-05:00",
       "requisition_id": "PIP-262937",
       "title": "Industry Principal, Insurance",
       "company_name": "Anthropic",
@@ -8676,6 +8478,39 @@
       "title": "Internal Communications Manager, Product",
       "company_name": "Anthropic",
       "first_published": "2026-11-05T11:54:12-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4583438008,
+      "location": {
+        "name": "San Francisco, CA | New York City, NY"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5498426008,
+      "updated_at": "2026-12-03T13:33:36-05:00",
+      "requisition_id": "REQ-26-2382-01",
+      "title": "Internal Mobility Partner",
+      "company_name": "Anthropic",
+      "first_published": "2026-12-03T13:33:36-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -9406,39 +9241,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5443331008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4557476008,
-      "location": {
-        "name": "Tokyo, Japan"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5443331008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0467-01",
-      "title": "Manager, Applied AI Architect",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-12T23:07:58-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
       "data_compliance": [
         {
@@ -9468,6 +9270,39 @@
       "title": "Manager, Applied AI Architect",
       "company_name": "Anthropic",
       "first_published": "2026-11-21T07:24:21-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5443331008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4557476008,
+      "location": {
+        "name": "Tokyo, Japan"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5443331008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "REQ-26-0467-01",
+      "title": "Manager, Applied AI Architect",
+      "company_name": "Anthropic",
+      "first_published": "2026-10-12T23:07:58-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -9600,39 +9435,6 @@
       "title": "Manager, Compliance & Regulatory Operations",
       "company_name": "Anthropic",
       "first_published": "2026-11-24T17:57:35-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5441893008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4556697008,
-      "location": {
-        "name": "San Francisco, CA | Seattle, WA"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5441893008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0455-01",
-      "title": "Manager, Compute Accounting",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-05T13:31:12-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -10000,39 +9802,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4571632008,
-      "location": {
-        "name": "Paris, France"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5471721008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-0881-01",
-      "title": "Manager, Forward Deployed Engineering",
-      "company_name": "Anthropic",
-      "first_published": "2026-11-04T05:14:43-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
       "data_compliance": [
         {
@@ -10062,6 +9831,39 @@
       "title": "Manager, Forward Deployed Engineering",
       "company_name": "Anthropic",
       "first_published": "2026-08-13T11:33:27-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4571632008,
+      "location": {
+        "name": "Paris, France"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5471721008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "REQ-26-0881-01",
+      "title": "Manager, Forward Deployed Engineering",
+      "company_name": "Anthropic",
+      "first_published": "2026-11-04T05:14:43-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -10561,39 +10363,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5475099008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4573176008,
-      "location": {
-        "name": "Canberra, Australia"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "Remote",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5475099008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-1315-01",
-      "title": "National Security Lead, APAC",
-      "company_name": "Anthropic",
-      "first_published": "2026-11-08T22:49:33-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
       "data_compliance": [
         {
@@ -11023,6 +10792,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5494235008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4581528008,
+      "location": {
+        "name": "San Francisco, CA | New York City, NY"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5494235008,
+      "updated_at": "2026-12-03T17:58:36-05:00",
+      "requisition_id": "REQ-26-0741-01",
+      "title": "Partner Sales Manager, Beneficial Deployments",
+      "company_name": "Anthropic",
+      "first_published": "2026-12-03T17:58:36-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5171950008",
       "data_compliance": [
         {
@@ -11179,7 +10981,7 @@
         }
       ],
       "id": 5464485008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-03T11:57:14-05:00",
       "requisition_id": "REQ-26-1077-01",
       "title": "Partner Specializations Lead",
       "company_name": "Anthropic",
@@ -11382,6 +11184,39 @@
       "title": "Performance Engineer, Inference Systems",
       "company_name": "Anthropic",
       "first_published": "2026-05-20T18:53:11-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4490433008,
+      "location": {
+        "name": "San Francisco, CA | New York City, NY | Seattle, WA"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5257689008,
+      "updated_at": "2026-12-03T21:36:34-05:00",
+      "requisition_id": "262954",
+      "title": "Platform Hardware Security",
+      "company_name": "Anthropic",
+      "first_published": "2026-06-15T15:46:47-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -12706,7 +12541,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5320469008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -12717,42 +12552,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 4509366008,
+      "internal_job_id": 4480048008,
       "location": {
-        "name": "San Francisco, CA"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "Remote",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5320469008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "266189",
-      "title": "Red Team Engineer, Safeguards",
-      "company_name": "Anthropic",
-      "first_published": "2026-07-10T18:50:56-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4565929008,
-      "location": {
-        "name": "Sydney, Australia"
+        "name": "Singapore"
       },
       "metadata": [
         {
@@ -12762,78 +12564,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5460515008,
+      "id": 5231205008,
       "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-L262608-02",
+      "requisition_id": "262608",
       "title": "Regional Research Economist, Economic Research",
       "company_name": "Anthropic",
-      "first_published": "2026-10-22T14:23:17-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4480045008,
-      "location": {
-        "name": "London, UK"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5231200008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "262607",
-      "title": "Regional Research Economist, Economic Research",
-      "company_name": "Anthropic",
-      "first_published": "2026-06-01T12:28:02-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4565933008,
-      "location": {
-        "name": "Tokyo, Japan"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5460521008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "REQ-26-L262608-04",
-      "title": "Regional Research Economist, Economic Research",
-      "company_name": "Anthropic",
-      "first_published": "2026-10-22T14:23:58-04:00",
+      "first_published": "2026-06-01T12:29:46-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -12871,7 +12607,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -12882,9 +12618,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 4480048008,
+      "internal_job_id": 4565933008,
       "location": {
-        "name": "Singapore"
+        "name": "Tokyo, Japan"
       },
       "metadata": [
         {
@@ -12894,12 +12630,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5231205008,
+      "id": 5460521008,
       "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "262608",
+      "requisition_id": "REQ-26-L262608-04",
       "title": "Regional Research Economist, Economic Research",
       "company_name": "Anthropic",
-      "first_published": "2026-06-01T12:29:46-04:00",
+      "first_published": "2026-10-22T14:23:58-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -12933,6 +12669,72 @@
       "title": "Regional Research Economist, Economic Research",
       "company_name": "Anthropic",
       "first_published": "2026-10-22T14:24:10-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4480045008,
+      "location": {
+        "name": "London, UK"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5231200008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "262607",
+      "title": "Regional Research Economist, Economic Research",
+      "company_name": "Anthropic",
+      "first_published": "2026-06-01T12:28:02-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4565929008,
+      "location": {
+        "name": "Sydney, Australia"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5460515008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "REQ-26-L262608-02",
+      "title": "Regional Research Economist, Economic Research",
+      "company_name": "Anthropic",
+      "first_published": "2026-10-22T14:23:17-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -13729,39 +13531,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5112018008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4424103008,
-      "location": {
-        "name": "Z\u00fcrich, CH"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5112018008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "PIP-260590",
-      "title": "Research Engineer, Production Model Post-Training",
-      "company_name": "Anthropic",
-      "first_published": "2026-02-12T03:43:42-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
       "data_compliance": [
         {
@@ -13791,6 +13560,39 @@
       "title": "Research Engineer, Production Model Post-Training",
       "company_name": "Anthropic",
       "first_published": "2025-04-01T19:41:06-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5112018008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4424103008,
+      "location": {
+        "name": "Z\u00fcrich, CH"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5112018008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "PIP-260590",
+      "title": "Research Engineer, Production Model Post-Training",
+      "company_name": "Anthropic",
+      "first_published": "2026-02-12T03:43:42-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -14554,6 +14356,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4583516008,
+      "location": {
+        "name": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5498583008,
+      "updated_at": "2026-12-03T20:50:46-05:00",
+      "requisition_id": "PIP-268028",
+      "title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
+      "company_name": "Anthropic",
+      "first_published": "2026-12-03T20:50:46-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008",
       "data_compliance": [
         {
@@ -14583,6 +14418,39 @@
       "title": "Safeguards Enforcement Analyst, Cyber Harm ",
       "company_name": "Anthropic",
       "first_published": "2026-07-10T19:43:23-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4583517008,
+      "location": {
+        "name": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5498585008,
+      "updated_at": "2026-12-03T20:54:17-05:00",
+      "requisition_id": "PIP-268029",
+      "title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
+      "company_name": "Anthropic",
+      "first_published": "2026-12-03T20:54:17-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15676,39 +15544,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5400160008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4537571008,
-      "location": {
-        "name": "London, UK"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5400160008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "PIP-267088",
-      "title": "Software Engineer, Business Technology",
-      "company_name": "Anthropic",
-      "first_published": "2026-08-24T16:50:24-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5400153008",
       "data_compliance": [
         {
@@ -15738,6 +15573,39 @@
       "title": "Software Engineer, Business Technology",
       "company_name": "Anthropic",
       "first_published": "2026-08-24T16:45:36-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5400160008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4537571008,
+      "location": {
+        "name": "London, UK"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5400160008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "PIP-267088",
+      "title": "Software Engineer, Business Technology",
+      "company_name": "Anthropic",
+      "first_published": "2026-08-24T16:50:24-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -17240,7 +17108,7 @@
       ],
       "internal_job_id": 4574479008,
       "location": {
-        "name": "San Francisco, CA"
+        "name": "New York City, NY; San Francisco, CA; Seattle, WA"
       },
       "metadata": [
         {
@@ -17251,7 +17119,7 @@
         }
       ],
       "id": 5477652008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-03T13:33:33-05:00",
       "requisition_id": "REQ-26-0193-01",
       "title": "Staff+ Software Engineer, Consumer",
       "company_name": "Anthropic",
@@ -17392,39 +17260,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5484144008",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 4337601008,
-      "location": {
-        "name": "London, UK"
-      },
-      "metadata": [
-        {
-          "id": 4036944008,
-          "name": "Location Type",
-          "value": "On-Site",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 5484144008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "10225",
-      "title": "Staff+ Software Engineer, Deployment",
-      "company_name": "Anthropic",
-      "first_published": "2026-11-16T19:33:44-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466480008",
       "data_compliance": [
         {
@@ -17454,6 +17289,39 @@
       "title": "Staff+ Software Engineer, Deployment",
       "company_name": "Anthropic",
       "first_published": "2026-10-28T16:52:27-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5484144008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4337601008,
+      "location": {
+        "name": "London, UK"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5484144008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "10225",
+      "title": "Staff+ Software Engineer, Deployment",
+      "company_name": "Anthropic",
+      "first_published": "2026-11-16T19:33:44-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -17801,7 +17669,7 @@
       ],
       "internal_job_id": 4564525008,
       "location": {
-        "name": "San Francisco, CA | Seattle, WA"
+        "name": "New York City, NY; San Francisco, CA; Seattle, WA"
       },
       "metadata": [
         {
@@ -17812,7 +17680,7 @@
         }
       ],
       "id": 5457716008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-03T14:32:31-05:00",
       "requisition_id": "REQ-26-1153-01",
       "title": "Staff Software Engineer, Finance Engineering",
       "company_name": "Anthropic",
@@ -19405,6 +19273,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499957008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4527336008,
+      "location": {
+        "name": "San Francisco, CA | New York City, NY"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5499957008,
+      "updated_at": "2026-12-03T13:52:45-05:00",
+      "requisition_id": "PIP-266434",
+      "title": "Strategic Account Executive, Energy & Resources",
+      "company_name": "Anthropic",
+      "first_published": "2026-12-03T13:52:45-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5480875008",
       "data_compliance": [
         {
@@ -19561,7 +19462,7 @@
         }
       ],
       "id": 5490572008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-03T15:00:18-05:00",
       "requisition_id": "11918",
       "title": "Strategic Account Executive, Hedge Funds",
       "company_name": "Anthropic",
@@ -19570,7 +19471,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5379806008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499958008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -19593,12 +19494,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 5379806008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "id": 5499958008,
+      "updated_at": "2026-12-03T13:52:33-05:00",
       "requisition_id": "PIP-266434",
-      "title": "Strategic Account Executive, Industries",
+      "title": "Strategic Account Executive, Industrials",
       "company_name": "Anthropic",
-      "first_published": "2026-08-14T14:44:00-04:00",
+      "first_published": "2026-12-03T13:52:33-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -19669,6 +19570,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4527336008,
+      "location": {
+        "name": "San Francisco, CA | New York City, NY"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": "On-Site",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5499956008,
+      "updated_at": "2026-12-03T13:52:52-05:00",
+      "requisition_id": "PIP-266434",
+      "title": "Strategic Account Executive, Manufacturing",
+      "company_name": "Anthropic",
+      "first_published": "2026-12-03T13:52:52-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498552008",
       "data_compliance": [
         {
@@ -19702,7 +19636,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5138549008",
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -19713,24 +19647,24 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 4436436008,
+      "internal_job_id": 4527336008,
       "location": {
-        "name": "San Francisco, CA"
+        "name": "San Francisco, CA | New York City, NY"
       },
       "metadata": [
         {
           "id": 4036944008,
           "name": "Location Type",
-          "value": null,
+          "value": "On-Site",
           "value_type": "single_select"
         }
       ],
-      "id": 5138549008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
-      "requisition_id": "PIP-261052",
-      "title": "Strategic Account Executive, Tech",
+      "id": 5499955008,
+      "updated_at": "2026-12-03T13:53:09-05:00",
+      "requisition_id": "PIP-266434",
+      "title": "Strategic Account Executive, Semiconductors & High Tech",
       "company_name": "Anthropic",
-      "first_published": "2026-11-19T12:22:29-05:00",
+      "first_published": "2026-12-03T13:53:09-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -19764,6 +19698,39 @@
       "title": "Strategic Account Executive, Tech",
       "company_name": "Anthropic",
       "first_published": "2026-08-28T19:27:05-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5138549008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4436436008,
+      "location": {
+        "name": "San Francisco, CA"
+      },
+      "metadata": [
+        {
+          "id": 4036944008,
+          "name": "Location Type",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5138549008,
+      "updated_at": "2026-12-01T13:29:50-05:00",
+      "requisition_id": "PIP-261052",
+      "title": "Strategic Account Executive, Tech",
+      "company_name": "Anthropic",
+      "first_published": "2026-11-19T12:22:29-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -20518,7 +20485,7 @@
         }
       ],
       "id": 5013743008,
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-03T13:20:11-05:00",
       "requisition_id": "11510",
       "title": "Technical Program Manager, Data Center Infrastructure",
       "company_name": "Anthropic",
@@ -21419,6 +21386,6 @@
     }
   ],
   "meta": {
-    "total": 649
+    "total": 648
   }
 }

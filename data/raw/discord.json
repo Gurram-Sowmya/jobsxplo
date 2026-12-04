@@ -954,6 +954,46 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8942653002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 6583452002,
+      "location": {
+        "name": "San Francisco Bay Area"
+      },
+      "metadata": [
+        {
+          "id": 4105571002,
+          "name": "Featured on Website",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 96196709002,
+          "name": "Careers Site Department",
+          "value": "Trust & Safety",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8942653002,
+      "updated_at": "2026-12-03T16:34:31-05:00",
+      "requisition_id": "R-101083",
+      "title": "Staff Scaled Abuse Scientist",
+      "company_name": "Discord",
+      "first_published": "2026-12-03T16:20:29-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8802354002",
       "data_compliance": [
         {
@@ -1234,6 +1274,6 @@
     }
   ],
   "meta": {
-    "total": 31
+    "total": 32
   }
 }
