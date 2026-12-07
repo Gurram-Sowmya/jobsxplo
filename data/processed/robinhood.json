@@ -1657,6 +1657,41 @@
       "role_category": "Other"
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3626733,
+      "location": {
+        "name": "Menlo Park, CA"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "FINANCE & STRATEGY",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8404511,
+      "updated_at": "2026-12-07T12:13:56-05:00",
+      "requisition_id": "JR109813",
+      "title": "Finance & Strategy Senior Manager",
+      "company_name": "Robinhood",
+      "first_published": "2026-11-24T14:25:41-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Finance & Strategy Senior Manager",
+      "role_category": "Operations Manager"
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
       "data_compliance": [
         {
@@ -1938,41 +1973,6 @@
       "application_deadline": null,
       "raw_title": "Internal Audit Manager",
       "role_category": "Operations Manager"
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8202146?t=gh_src=&gh_jid=8202146",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3549858,
-      "location": {
-        "name": "Ljubljana, Slovenia"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "FINANCE & STRATEGY",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8202146,
-      "updated_at": "2026-12-02T12:20:23-05:00",
-      "requisition_id": "JR109527",
-      "title": "Internal Audit Senior Associate",
-      "company_name": "Robinhood",
-      "first_published": "2026-09-24T05:47:39-04:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Internal Audit Senior Associate",
-      "role_category": "Other"
     },
     {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8250286?t=gh_src=&gh_jid=8250286",
@@ -3311,7 +3311,7 @@
       "role_category": "Data Scientist"
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511",
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8289388?t=gh_src=&gh_jid=8289388",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3322,44 +3322,9 @@
           "demographic_data_consent_applies": true
         }
       ],
-      "internal_job_id": 3626733,
+      "internal_job_id": 3086259,
       "location": {
-        "name": "Menlo Park, CA"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "FINANCE & STRATEGY",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8404511,
-      "updated_at": "2026-12-02T14:16:58-05:00",
-      "requisition_id": "JR109813",
-      "title": "Senior Finance & Strategy Senior Manager",
-      "company_name": "Robinhood",
-      "first_published": "2026-11-24T14:25:41-05:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Senior Finance & Strategy Senior Manager",
-      "role_category": "Other"
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/7950769?t=gh_src=&gh_jid=7950769",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3452665,
-      "location": {
-        "name": "Bellevue, WA; Menlo Park, CA; New York, NY"
+        "name": "Menlo Park, CA; New York, NY"
       },
       "metadata": [
         {
@@ -3369,16 +3334,16 @@
           "value_type": "single_select"
         }
       ],
-      "id": 7950769,
-      "updated_at": "2026-11-24T12:41:06-05:00",
-      "requisition_id": "JR108755",
-      "title": "Senior Full Stack Engineer, Credit Cards & Banking",
+      "id": 8289388,
+      "updated_at": "2026-11-23T16:59:27-05:00",
+      "requisition_id": "1685",
+      "title": "Senior iOS Engineer, Crypto Trading",
       "company_name": "Robinhood",
-      "first_published": "2026-11-23T20:04:52-05:00",
+      "first_published": "2026-10-16T13:28:14-04:00",
       "language": "en",
       "application_deadline": null,
-      "raw_title": "Senior Full Stack Engineer, Credit Cards & Banking",
-      "role_category": "Full Stack Engineer"
+      "raw_title": "Senior iOS Engineer, Crypto Trading",
+      "role_category": "Mobile Engineer"
     },
     {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8319701?t=gh_src=&gh_jid=8319701",
@@ -3410,41 +3375,6 @@
       "title": "Senior iOS Engineer, Crypto Trading",
       "company_name": "Robinhood",
       "first_published": "2026-10-23T19:19:36-04:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Senior iOS Engineer, Crypto Trading",
-      "role_category": "Mobile Engineer"
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8289388?t=gh_src=&gh_jid=8289388",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3086259,
-      "location": {
-        "name": "Menlo Park, CA; New York, NY"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "SOFTWARE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8289388,
-      "updated_at": "2026-11-23T16:59:27-05:00",
-      "requisition_id": "1685",
-      "title": "Senior iOS Engineer, Crypto Trading",
-      "company_name": "Robinhood",
-      "first_published": "2026-10-16T13:28:14-04:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Senior iOS Engineer, Crypto Trading",
@@ -5202,41 +5132,6 @@
       "role_category": "Software Engineer"
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3573401,
-      "location": {
-        "name": "Menlo Park, CA; New York, NY"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "SOFTWARE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8258305,
-      "updated_at": "2026-11-09T09:45:40-05:00",
-      "requisition_id": "1952",
-      "title": "Software Engineer, Web3 Backend",
-      "company_name": "Robinhood",
-      "first_published": "2026-10-07T04:07:43-04:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Software Engineer, Web3 Backend",
-      "role_category": "Backend Engineer"
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src=&gh_jid=8258307",
       "data_compliance": [
         {
@@ -5266,6 +5161,41 @@
       "title": "Software Engineer, Web3 Backend",
       "company_name": "Robinhood",
       "first_published": "2026-10-07T04:41:09-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Software Engineer, Web3 Backend",
+      "role_category": "Backend Engineer"
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3573401,
+      "location": {
+        "name": "Menlo Park, CA; New York, NY"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "SOFTWARE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8258305,
+      "updated_at": "2026-11-09T09:45:40-05:00",
+      "requisition_id": "1952",
+      "title": "Software Engineer, Web3 Backend",
+      "company_name": "Robinhood",
+      "first_published": "2026-10-07T04:07:43-04:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Software Engineer, Web3 Backend",
@@ -5832,41 +5762,6 @@
       "role_category": "Software Engineer"
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&gh_jid=8244209",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3567082,
-      "location": {
-        "name": "Toronto, Canada"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "INFRASTRUCTURE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8244209,
-      "updated_at": "2026-10-30T11:14:12-04:00",
-      "requisition_id": "JR109463",
-      "title": "Staff Software Engineer, Backend Platform",
-      "company_name": "Robinhood",
-      "first_published": "2026-10-08T21:55:56-04:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Staff Software Engineer, Backend Platform",
-      "role_category": "Backend Engineer"
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&gh_jid=8266107",
       "data_compliance": [
         {
@@ -5896,6 +5791,41 @@
       "title": "Staff Software Engineer, Backend Platform",
       "company_name": "Robinhood",
       "first_published": "2026-10-08T21:58:08-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Staff Software Engineer, Backend Platform",
+      "role_category": "Backend Engineer"
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&gh_jid=8244209",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3567082,
+      "location": {
+        "name": "Toronto, Canada"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "INFRASTRUCTURE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8244209,
+      "updated_at": "2026-10-30T11:14:12-04:00",
+      "requisition_id": "JR109463",
+      "title": "Staff Software Engineer, Backend Platform",
+      "company_name": "Robinhood",
+      "first_published": "2026-10-08T21:55:56-04:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Staff Software Engineer, Backend Platform",
@@ -5937,41 +5867,6 @@
       "role_category": "Software Engineer"
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8186166?t=gh_src=&gh_jid=8186166",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3542430,
-      "location": {
-        "name": "London, UK"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "INFRASTRUCTURE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8186166,
-      "updated_at": "2026-11-10T13:17:33-05:00",
-      "requisition_id": "JR109440",
-      "title": "Staff Software Engineer, Exchange Platform",
-      "company_name": "Robinhood",
-      "first_published": "2026-10-09T10:55:03-04:00",
-      "language": "en",
-      "application_deadline": "2026-12-13T10:55:03-05:00",
-      "raw_title": "Staff Software Engineer, Exchange Platform",
-      "role_category": "Software Engineer"
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312",
       "data_compliance": [
         {
@@ -6003,6 +5898,41 @@
       "first_published": "2026-10-22T03:41:43-04:00",
       "language": "en",
       "application_deadline": "2026-12-26T03:41:43-05:00",
+      "raw_title": "Staff Software Engineer, Exchange Platform",
+      "role_category": "Software Engineer"
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8186166?t=gh_src=&gh_jid=8186166",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3542430,
+      "location": {
+        "name": "London, UK"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "INFRASTRUCTURE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8186166,
+      "updated_at": "2026-11-10T13:17:33-05:00",
+      "requisition_id": "JR109440",
+      "title": "Staff Software Engineer, Exchange Platform",
+      "company_name": "Robinhood",
+      "first_published": "2026-10-09T10:55:03-04:00",
+      "language": "en",
+      "application_deadline": "2026-12-13T10:55:03-05:00",
       "raw_title": "Staff Software Engineer, Exchange Platform",
       "role_category": "Software Engineer"
     },
