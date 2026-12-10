@@ -127,7 +127,7 @@
         }
       ],
       "id": 7272599,
-      "updated_at": "2026-12-04T13:43:10-05:00",
+      "updated_at": "2026-12-09T15:53:38-05:00",
       "requisition_id": "EG889",
       "title": "Activation Sales Development Representative I",
       "company_name": "Instacart",
@@ -172,11 +172,101 @@
         }
       ],
       "id": 7144697,
-      "updated_at": "2026-12-04T13:43:10-05:00",
+      "updated_at": "2026-12-09T15:53:43-05:00",
       "requisition_id": "EG889",
       "title": "Activation Sales Development Representative II",
       "company_name": "Instacart",
       "first_published": "2025-08-07T19:08:44-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8469346",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3670920,
+      "location": {
+        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8469346,
+      "updated_at": "2026-12-09T17:07:35-05:00",
+      "requisition_id": "MH185",
+      "title": "Applied AI Lead",
+      "company_name": "Instacart",
+      "first_published": "2026-12-09T16:46:33-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8469344",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3670920,
+      "location": {
+        "name": "United States - Remote"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8469344,
+      "updated_at": "2026-12-09T17:07:24-05:00",
+      "requisition_id": "MH185",
+      "title": "Applied AI Lead",
+      "company_name": "Instacart",
+      "first_published": "2026-12-09T16:46:30-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -586,51 +676,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8080512",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3407925,
-      "location": {
-        "name": "United States - Remote"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8080512,
-      "updated_at": "2026-12-04T13:43:10-05:00",
-      "requisition_id": "MH141",
-      "title": "Detection Engineer II",
-      "company_name": "Instacart",
-      "first_published": "2026-07-22T16:48:21-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8080532",
       "data_compliance": [
         {
@@ -676,7 +721,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8265981",
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8080512",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -687,7 +732,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3564787,
+      "internal_job_id": 3407925,
       "location": {
         "name": "United States - Remote"
       },
@@ -711,12 +756,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8265981,
+      "id": 8080512,
       "updated_at": "2026-12-04T13:43:10-05:00",
-      "requisition_id": "PR00154",
-      "title": "Director, AI Solutions Strategy & Planning",
+      "requisition_id": "MH141",
+      "title": "Detection Engineer II",
       "company_name": "Instacart",
-      "first_published": "2026-10-08T19:34:55-04:00",
+      "first_published": "2026-07-22T16:48:21-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -762,6 +807,51 @@
       "title": "Director, AI Solutions Strategy & Planning",
       "company_name": "Instacart",
       "first_published": "2026-10-08T19:34:58-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8265981",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3564787,
+      "location": {
+        "name": "United States - Remote"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8265981,
+      "updated_at": "2026-12-04T13:43:10-05:00",
+      "requisition_id": "PR00154",
+      "title": "Director, AI Solutions Strategy & Planning",
+      "company_name": "Instacart",
+      "first_published": "2026-10-08T19:34:55-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -946,51 +1036,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8412533",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3630369,
-      "location": {
-        "name": "United States - Remote"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8412533,
-      "updated_at": "2026-12-04T13:43:10-05:00",
-      "requisition_id": "PR00372",
-      "title": "Director, Technical Program Management",
-      "company_name": "Instacart",
-      "first_published": "2026-11-23T16:44:57-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8412535",
       "data_compliance": [
         {
@@ -1036,7 +1081,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8458414",
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8412533",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1047,10 +1092,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "education": "education_optional",
-      "internal_job_id": 3662938,
+      "internal_job_id": 3630369,
       "location": {
-        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
+        "name": "United States - Remote"
       },
       "metadata": [
         {
@@ -1072,12 +1116,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8458414,
-      "updated_at": "2026-12-07T17:13:16-05:00",
-      "requisition_id": "PR00337",
-      "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ",
+      "id": 8412533,
+      "updated_at": "2026-12-04T13:43:10-05:00",
+      "requisition_id": "PR00372",
+      "title": "Director, Technical Program Management",
       "company_name": "Instacart",
-      "first_published": "2026-12-07T17:13:16-05:00",
+      "first_published": "2026-11-23T16:44:57-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1124,6 +1168,52 @@
       "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ",
       "company_name": "Instacart",
       "first_published": "2026-12-07T17:13:13-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8458414",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 3662938,
+      "location": {
+        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8458414,
+      "updated_at": "2026-12-07T17:13:16-05:00",
+      "requisition_id": "PR00337",
+      "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ",
+      "company_name": "Instacart",
+      "first_published": "2026-12-07T17:13:16-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1308,6 +1398,51 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8400955",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3625522,
+      "location": {
+        "name": "United States - Remote"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8400955,
+      "updated_at": "2026-12-07T17:12:00-05:00",
+      "requisition_id": "PR00318",
+      "title": "Insights Manager",
+      "company_name": "Instacart",
+      "first_published": "2026-11-18T18:04:43-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8400957",
       "data_compliance": [
         {
@@ -1353,7 +1488,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8400955",
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8470855",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1364,7 +1499,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3625522,
+      "internal_job_id": 3671871,
       "location": {
         "name": "United States - Remote"
       },
@@ -1388,12 +1523,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8400955,
-      "updated_at": "2026-12-07T17:12:00-05:00",
-      "requisition_id": "PR00318",
-      "title": "Insights Manager",
+      "id": 8470855,
+      "updated_at": "2026-12-09T17:02:11-05:00",
+      "requisition_id": "PR00446",
+      "title": "IP Counsel",
       "company_name": "Instacart",
-      "first_published": "2026-11-18T18:04:43-05:00",
+      "first_published": "2026-12-09T17:02:11-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1713,51 +1848,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8356130",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3611561,
-      "location": {
-        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8356130,
-      "updated_at": "2026-11-06T16:09:48-05:00",
-      "requisition_id": "PR00324",
-      "title": "Principal Product Manager, Ads Quality",
-      "company_name": "Instacart",
-      "first_published": "2026-11-05T13:59:09-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8356128",
       "data_compliance": [
         {
@@ -1799,6 +1889,51 @@
       "title": "Principal Product Manager, Ads Quality",
       "company_name": "Instacart",
       "first_published": "2026-11-05T13:59:08-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8356130",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3611561,
+      "location": {
+        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8356130,
+      "updated_at": "2026-11-06T16:09:48-05:00",
+      "requisition_id": "PR00324",
+      "title": "Principal Product Manager, Ads Quality",
+      "company_name": "Instacart",
+      "first_published": "2026-11-05T13:59:09-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2028,51 +2163,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8448088",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3653796,
-      "location": {
-        "name": "United States - Remote"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8448088,
-      "updated_at": "2026-12-04T16:14:27-05:00",
-      "requisition_id": "PR00380",
-      "title": "Retail Partner Lead",
-      "company_name": "Instacart",
-      "first_published": "2026-12-04T16:14:27-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8448090",
       "data_compliance": [
         {
@@ -2114,6 +2204,51 @@
       "title": "Retail Partner Lead",
       "company_name": "Instacart",
       "first_published": "2026-12-04T16:14:29-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8448088",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3653796,
+      "location": {
+        "name": "United States - Remote"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8448088,
+      "updated_at": "2026-12-04T16:14:27-05:00",
+      "requisition_id": "PR00380",
+      "title": "Retail Partner Lead",
+      "company_name": "Instacart",
+      "first_published": "2026-12-04T16:14:27-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2883,51 +3018,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8359777",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3612786,
-      "location": {
-        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8359777,
-      "updated_at": "2026-11-06T18:52:48-05:00",
-      "requisition_id": "R018242",
-      "title": "Senior Global Mobility and Immigration Specialist",
-      "company_name": "Instacart",
-      "first_published": "2026-11-06T13:34:12-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8359775",
       "data_compliance": [
         {
@@ -2969,6 +3059,51 @@
       "title": "Senior Global Mobility and Immigration Specialist",
       "company_name": "Instacart",
       "first_published": "2026-11-06T13:34:08-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8359777",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3612786,
+      "location": {
+        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8359777,
+      "updated_at": "2026-11-06T18:52:48-05:00",
+      "requisition_id": "R018242",
+      "title": "Senior Global Mobility and Immigration Specialist",
+      "company_name": "Instacart",
+      "first_published": "2026-11-06T13:34:12-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3018,51 +3153,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8240307",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3565660,
-      "location": {
-        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8240307,
-      "updated_at": "2026-10-30T14:31:40-04:00",
-      "requisition_id": "MH163",
-      "title": "Senior Machine Learning Engineer, Fulfillment",
-      "company_name": "Instacart",
-      "first_published": "2026-10-30T14:31:40-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8240305",
       "data_compliance": [
         {
@@ -3104,6 +3194,51 @@
       "title": "Senior Machine Learning Engineer, Fulfillment",
       "company_name": "Instacart",
       "first_published": "2026-10-30T14:31:38-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8240307",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3565660,
+      "location": {
+        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8240307,
+      "updated_at": "2026-10-30T14:31:40-04:00",
+      "requisition_id": "MH163",
+      "title": "Senior Machine Learning Engineer, Fulfillment",
+      "company_name": "Instacart",
+      "first_published": "2026-10-30T14:31:40-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3423,51 +3558,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8373034",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3616172,
-      "location": {
-        "name": "United States - Remote"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8373034,
-      "updated_at": "2026-11-10T12:56:03-05:00",
-      "requisition_id": "PR00261",
-      "title": "Senior Product Manager, Instacart Business - Growth",
-      "company_name": "Instacart",
-      "first_published": "2026-11-10T12:54:25-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8373036",
       "data_compliance": [
         {
@@ -3513,7 +3603,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8292786",
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8373034",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3524,7 +3614,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3585984,
+      "internal_job_id": 3616172,
       "location": {
         "name": "United States - Remote"
       },
@@ -3548,12 +3638,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8292786,
-      "updated_at": "2026-11-05T10:09:53-05:00",
-      "requisition_id": "MH175",
-      "title": "Senior Sales Engineer",
+      "id": 8373034,
+      "updated_at": "2026-11-10T12:56:03-05:00",
+      "requisition_id": "PR00261",
+      "title": "Senior Product Manager, Instacart Business - Growth",
       "company_name": "Instacart",
-      "first_published": "2026-10-16T19:07:23-04:00",
+      "first_published": "2026-11-10T12:54:25-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3599,6 +3689,51 @@
       "title": "Senior Sales Engineer",
       "company_name": "Instacart",
       "first_published": "2026-10-16T19:07:25-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8292786",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3585984,
+      "location": {
+        "name": "United States - Remote"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8292786,
+      "updated_at": "2026-11-05T10:09:53-05:00",
+      "requisition_id": "MH175",
+      "title": "Senior Sales Engineer",
+      "company_name": "Instacart",
+      "first_published": "2026-10-16T19:07:23-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3738,51 +3873,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8240350",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3565671,
-      "location": {
-        "name": "United States - Remote"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8240350,
-      "updated_at": "2026-10-30T14:31:48-04:00",
-      "requisition_id": "MH164",
-      "title": "Senior Software Engineer, Enterprise AI",
-      "company_name": "Instacart",
-      "first_published": "2026-10-30T14:31:48-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8240352",
       "data_compliance": [
         {
@@ -3824,6 +3914,51 @@
       "title": "Senior Software Engineer, Enterprise AI",
       "company_name": "Instacart",
       "first_published": "2026-10-30T14:31:50-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8240350",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3565671,
+      "location": {
+        "name": "United States - Remote"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8240350,
+      "updated_at": "2026-10-30T14:31:48-04:00",
+      "requisition_id": "MH164",
+      "title": "Senior Software Engineer, Enterprise AI",
+      "company_name": "Instacart",
+      "first_published": "2026-10-30T14:31:48-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4053,51 +4188,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://instacart.careers/job/?gh_jid=8141535",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3523509,
-      "location": {
-        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
-      },
-      "metadata": [
-        {
-          "id": 16452,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 740030,
-          "name": "Exemption Status",
-          "value": "Exempt",
-          "value_type": "single_select"
-        },
-        {
-          "id": 235666,
-          "name": "Time Type",
-          "value": "Full time",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8141535,
-      "updated_at": "2026-12-02T13:34:16-05:00",
-      "requisition_id": "MH182",
-      "title": "Senior Software Engineer II, Marketing Enablement & Technology",
-      "company_name": "Instacart",
-      "first_published": "2026-08-19T09:50:06-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://instacart.careers/job/?gh_jid=8141533",
       "data_compliance": [
         {
@@ -4139,6 +4229,51 @@
       "title": "Senior Software Engineer II, Marketing Enablement & Technology",
       "company_name": "Instacart",
       "first_published": "2026-08-19T09:50:05-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://instacart.careers/job/?gh_jid=8141535",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3523509,
+      "location": {
+        "name": "Canada - Remote (ON, AB, BC, or NS Only)"
+      },
+      "metadata": [
+        {
+          "id": 16452,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 740030,
+          "name": "Exemption Status",
+          "value": "Exempt",
+          "value_type": "single_select"
+        },
+        {
+          "id": 235666,
+          "name": "Time Type",
+          "value": "Full time",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8141535,
+      "updated_at": "2026-12-02T13:34:16-05:00",
+      "requisition_id": "MH182",
+      "title": "Senior Software Engineer II, Marketing Enablement & Technology",
+      "company_name": "Instacart",
+      "first_published": "2026-08-19T09:50:06-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4774,6 +4909,6 @@
     }
   ],
   "meta": {
-    "total": 106
+    "total": 109
   }
 }
