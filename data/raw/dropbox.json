@@ -70,7 +70,7 @@
         {
           "id": 113830,
           "name": "Dropboxer Level",
-          "value": "IC3",
+          "value": "IC4",
           "value_type": "single_select"
         },
         {
@@ -81,7 +81,7 @@
         }
       ],
       "id": 8433783,
-      "updated_at": "2026-12-07T11:44:54-05:00",
+      "updated_at": "2026-12-11T14:16:33-05:00",
       "requisition_id": "R11831",
       "title": "Account Executive",
       "company_name": "Dropbox",
@@ -170,100 +170,11 @@
         }
       ],
       "id": 8393442,
-      "updated_at": "2026-12-01T16:57:38-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11740",
       "title": "APJ Communications Lead",
       "company_name": "Dropbox",
       "first_published": "2026-11-19T17:56:26-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8328516?gh_jid=8328516",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3600097,
-      "location": {
-        "name": "Remote - Mexico"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Security",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC3",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8328516,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11758",
-      "title": "Application Security Engineer",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-12T12:57:36-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -348,7 +259,7 @@
         }
       ],
       "id": 8328511,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11758",
       "title": "Application Security Engineer",
       "company_name": "Dropbox",
@@ -357,7 +268,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701",
+      "absolute_url": "https://jobs.dropbox.com/listing/8328516?gh_jid=8328516",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -370,7 +281,7 @@
       ],
       "education": "education_required",
       "employment": "employment_required",
-      "internal_job_id": 3220847,
+      "internal_job_id": 3600097,
       "location": {
         "name": "Remote - Mexico"
       },
@@ -390,7 +301,7 @@
         {
           "id": 397072,
           "name": "Parent Job ID",
-          "value": "Eng - 3220847",
+          "value": null,
           "value_type": "single_select"
         },
         {
@@ -408,19 +319,19 @@
         {
           "id": 29942941,
           "name": "Time Type",
-          "value": null,
+          "value": "Full Time",
           "value_type": "single_select"
         },
         {
           "id": 3465818,
           "name": "Location Cost Tier",
-          "value": null,
+          "value": "Mid",
           "value_type": "single_select"
         },
         {
           "id": 696737,
           "name": "Skillset",
-          "value": "Product SWE BE",
+          "value": "Security",
           "value_type": "single_select"
         },
         {
@@ -436,12 +347,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 7172701,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "PARENT",
-      "title": "Backend Product Software Engineer",
+      "id": 8328516,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11758",
+      "title": "Application Security Engineer",
       "company_name": "Dropbox",
-      "first_published": "2026-10-29T08:40:17-04:00",
+      "first_published": "2026-11-12T12:57:36-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -526,11 +437,100 @@
         }
       ],
       "id": 7752226,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "PARENT",
       "title": "Backend Product Software Engineer",
       "company_name": "Dropbox",
       "first_published": "2026-10-30T07:05:41-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3220847,
+      "location": {
+        "name": "Remote - Mexico"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "Engineering Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": "Eng - 3220847",
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Product SWE BE",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC3",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7172701,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "PARENT",
+      "title": "Backend Product Software Engineer",
+      "company_name": "Dropbox",
+      "first_published": "2026-10-29T08:40:17-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -615,100 +615,11 @@
         }
       ],
       "id": 8431856,
-      "updated_at": "2026-12-04T12:04:20-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11828",
       "title": "Compliance Program Manager",
       "company_name": "Dropbox",
       "first_published": "2026-12-04T12:04:20-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8427990?gh_jid=8427990",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3639930,
-      "location": {
-        "name": "Remote - Canada: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "GCO Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Marketing, Niche",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Marketing",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8427990,
-      "updated_at": "2026-12-02T16:45:27-05:00",
-      "requisition_id": "R11819",
-      "title": "Developer Marketing Manager, Campaigns & Ecosystem",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-02T16:45:27-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -793,11 +704,100 @@
         }
       ],
       "id": 8427989,
-      "updated_at": "2026-12-02T16:45:25-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11819",
       "title": "Developer Marketing Manager, Campaigns & Ecosystem",
       "company_name": "Dropbox",
       "first_published": "2026-12-02T16:45:25-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8427990?gh_jid=8427990",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3639930,
+      "location": {
+        "name": "Remote - Canada: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "GCO Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Marketing, Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Marketing",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8427990,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11819",
+      "title": "Developer Marketing Manager, Campaigns & Ecosystem",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-02T16:45:27-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -882,7 +882,7 @@
         }
       ],
       "id": 8275002,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11730",
       "title": "Director of Pricing and Packaging",
       "company_name": "Dropbox",
@@ -971,7 +971,7 @@
         }
       ],
       "id": 8417461,
-      "updated_at": "2026-12-07T20:32:20-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11807",
       "title": "Director of Product Design",
       "company_name": "Dropbox",
@@ -1060,7 +1060,7 @@
         }
       ],
       "id": 8417464,
-      "updated_at": "2026-12-07T20:32:22-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11807",
       "title": "Director of Product Design ",
       "company_name": "Dropbox",
@@ -1149,7 +1149,7 @@
         }
       ],
       "id": 8048844,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11638",
       "title": "Director, Strategic AI Partnerships",
       "company_name": "Dropbox",
@@ -1158,7 +1158,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://jobs.dropbox.com/listing/8381092?gh_jid=8381092",
+      "absolute_url": "https://jobs.dropbox.com/listing/8328491?gh_jid=8328491",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1171,7 +1171,7 @@
       ],
       "education": "education_required",
       "employment": "employment_required",
-      "internal_job_id": 3617585,
+      "internal_job_id": 3600094,
       "location": {
         "name": "Remote - US: Select locations"
       },
@@ -1179,7 +1179,7 @@
         {
           "id": 397108,
           "name": "Recruiting Team Responsible",
-          "value": "G&A Recruiting",
+          "value": "Engineering Recruiting",
           "value_type": "single_select"
         },
         {
@@ -1221,28 +1221,206 @@
         {
           "id": 696737,
           "name": "Skillset",
-          "value": "Finance, Niche",
+          "value": "EPD, Niche",
           "value_type": "single_select"
         },
         {
           "id": 113830,
           "name": "Dropboxer Level",
-          "value": "IC4",
+          "value": "MGR4",
           "value_type": "single_select"
         },
         {
           "id": 54678,
           "name": "Career Page Allocation",
-          "value": "Finance",
+          "value": "Engineering",
           "value_type": "single_select"
         }
       ],
-      "id": 8381092,
-      "updated_at": "2026-12-03T10:04:19-05:00",
-      "requisition_id": "R11776",
-      "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "id": 8328491,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11749",
+      "title": "FDE & AI Platform Engineering Manager, Corp IT",
       "company_name": "Dropbox",
-      "first_published": "2026-12-03T10:04:19-05:00",
+      "first_published": "2026-12-11T11:37:18-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3600094,
+      "location": {
+        "name": "Remote - Canada: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "Engineering Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "EPD, Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "MGR4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8328492,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11749",
+      "title": "FDE & AI Platform Engineering Manager, Corp IT",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-11T11:37:15-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3600094,
+      "location": {
+        "name": "Remote - Mexico"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "Engineering Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "EPD, Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "MGR4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8328489,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11749",
+      "title": "FDE & AI Platform Engineering Manager, Corp IT",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-11T11:37:21-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1327,11 +1505,100 @@
         }
       ],
       "id": 8381093,
-      "updated_at": "2026-12-03T10:04:21-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11776",
       "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
       "company_name": "Dropbox",
       "first_published": "2026-12-03T10:04:21-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8381092?gh_jid=8381092",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3617585,
+      "location": {
+        "name": "Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "G&A Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Finance, Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Finance",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8381092,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11776",
+      "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-03T10:04:19-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1416,7 +1683,7 @@
         }
       ],
       "id": 8386763,
-      "updated_at": "2026-12-03T10:04:53-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11777",
       "title": "Finance Transformation Project Manager, Order to Cash",
       "company_name": "Dropbox",
@@ -1505,7 +1772,7 @@
         }
       ],
       "id": 8386762,
-      "updated_at": "2026-12-03T10:04:48-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11777",
       "title": "Finance Transformation Project Manager, Order to Cash",
       "company_name": "Dropbox",
@@ -1594,7 +1861,7 @@
         }
       ],
       "id": 8386724,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11781",
       "title": "Financial Reporting & Technical Accounting Sr Analyst",
       "company_name": "Dropbox",
@@ -1683,100 +1950,11 @@
         }
       ],
       "id": 8386725,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11781",
       "title": "Financial Reporting & Technical Accounting Sr Analyst",
       "company_name": "Dropbox",
       "first_published": "2026-11-23T16:32:26-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8381085?gh_jid=8381085",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3617584,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "FP&A",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Finance",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8381085,
-      "updated_at": "2026-12-02T19:15:49-05:00",
-      "requisition_id": "R11773",
-      "title": "Finsys Record to Report Functional Lead",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-18T14:36:53-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1861,11 +2039,100 @@
         }
       ],
       "id": 8381086,
-      "updated_at": "2026-12-02T19:15:49-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11773",
       "title": "Finsys Record to Report Functional Lead",
       "company_name": "Dropbox",
       "first_published": "2026-11-18T14:36:55-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8381085?gh_jid=8381085",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3617584,
+      "location": {
+        "name": "Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "Engineering Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "FP&A",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Finance",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8381085,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11773",
+      "title": "Finsys Record to Report Functional Lead",
+      "company_name": "Dropbox",
+      "first_published": "2026-11-18T14:36:53-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1949,189 +2216,11 @@
         }
       ],
       "id": 8471857,
-      "updated_at": "2026-12-10T17:39:59-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "636",
       "title": "Global Collections Analyst Intern",
       "company_name": "Dropbox",
       "first_published": "2026-12-10T17:39:59-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8374438?gh_jid=8374438",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3616406,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "GCO Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "CX, Niche",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC2",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Customer Experience and Success",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8374438,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11782",
-      "title": "Implementation Architect",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-13T16:50:25-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8374439?gh_jid=8374439",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3616406,
-      "location": {
-        "name": "Remote - Canada: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "GCO Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "CX, Niche",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC2",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Customer Experience and Success",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8374439,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11782",
-      "title": "Implementation Architect",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-13T16:50:26-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2216,7 +2305,7 @@
         }
       ],
       "id": 7758123,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "PARENT",
       "title": "Infrastructure Software Engineer",
       "company_name": "Dropbox",
@@ -2305,100 +2394,11 @@
         }
       ],
       "id": 7172713,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "PARENT",
       "title": "Infrastructure Software Engineer",
       "company_name": "Dropbox",
       "first_published": "2026-11-06T13:35:23-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8394046?gh_jid=8394046",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3622926,
-      "location": {
-        "name": "Remote - Poland"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "International EPD",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Low",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Infra SWE",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC3",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8394046,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11785",
-      "title": "Infrastructure Software Engineer, Orchestration",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-18T12:19:08-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2483,7 +2483,7 @@
         }
       ],
       "id": 8249957,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11717",
       "title": "Integrated Campaign Strategist",
       "company_name": "Dropbox",
@@ -2572,100 +2572,11 @@
         }
       ],
       "id": 8249958,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11717",
       "title": "Integrated Campaign Strategist",
       "company_name": "Dropbox",
       "first_published": "2026-10-23T10:36:39-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3615102,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Business Development, Niche",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Business Strategy & Ops",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8366660,
-      "updated_at": "2026-12-06T21:54:28-05:00",
-      "requisition_id": "R11780",
-      "title": "Marketing Analytics Manager, Revenue Operations",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-25T10:13:27-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2750,11 +2661,100 @@
         }
       ],
       "id": 8366661,
-      "updated_at": "2026-12-06T21:54:36-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11780",
       "title": "Marketing Analytics Manager, Revenue Operations",
       "company_name": "Dropbox",
       "first_published": "2026-11-25T10:13:29-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3615102,
+      "location": {
+        "name": "Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Business Development, Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Business Strategy & Ops",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8366660,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11780",
+      "title": "Marketing Analytics Manager, Revenue Operations",
+      "company_name": "Dropbox",
+      "first_published": "2026-11-25T10:13:27-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2839,11 +2839,189 @@
         }
       ],
       "id": 8380192,
-      "updated_at": "2026-12-07T06:18:08-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11765",
       "title": "Partner Sales Manager (Indian Market) - Singapore ",
       "company_name": "Dropbox",
       "first_published": "2026-11-23T14:31:32-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8469734?gh_jid=8469734",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3671058,
+      "location": {
+        "name": "Remote - Canada: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "NAMER - Executive Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "High",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Group Product Manager",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC6",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Product Management",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8469734,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11850",
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-10T13:57:46-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8469729?gh_jid=8469729",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3671058,
+      "location": {
+        "name": "Remote - US: All locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "NAMER - Executive Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "High",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Group Product Manager",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC6",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Product Management",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8469729,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11850",
+      "title": "Principal Product Manager, Tigris Agent Cloud   ",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-10T13:57:48-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2928,7 +3106,7 @@
         }
       ],
       "id": 8261916,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11718",
       "title": "Principal Software Engineer, Product Engineering",
       "company_name": "Dropbox",
@@ -3017,7 +3195,7 @@
         }
       ],
       "id": 8261911,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11718",
       "title": "Principal Software Engineer, Product Engineering",
       "company_name": "Dropbox",
@@ -3106,7 +3284,7 @@
         }
       ],
       "id": 8404841,
-      "updated_at": "2026-12-03T18:27:58-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11788",
       "title": "Product Designer",
       "company_name": "Dropbox",
@@ -3195,7 +3373,7 @@
         }
       ],
       "id": 8404838,
-      "updated_at": "2026-12-03T18:27:44-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11788",
       "title": "Product Designer",
       "company_name": "Dropbox",
@@ -3284,7 +3462,7 @@
         }
       ],
       "id": 8412493,
-      "updated_at": "2026-12-01T18:39:33-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11798",
       "title": "Product Marketing Manager, DBX Platforms",
       "company_name": "Dropbox",
@@ -3373,11 +3551,100 @@
         }
       ],
       "id": 8412492,
-      "updated_at": "2026-12-01T18:39:36-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11798",
       "title": "Product Marketing Manager, Dropbox Platform",
       "company_name": "Dropbox",
       "first_published": "2026-12-01T18:39:36-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8430037?gh_jid=8430037",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3641362,
+      "location": {
+        "name": "Remote - Canada: Select locations; Remote - Mexico City, Mexico; Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "GCO Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "CX Support Specialist",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC2",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Customer Experience and Success",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8430037,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11815",
+      "title": "Product Support Representative - DBX Agent Cloud",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-11T09:44:15-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3462,100 +3729,11 @@
         }
       ],
       "id": 8380185,
-      "updated_at": "2026-12-07T06:18:55-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11766",
       "title": "Region Head, Asia",
       "company_name": "Dropbox",
       "first_published": "2026-11-23T14:32:50-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8417456?gh_jid=8417456",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3632801,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Design Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Design Operations",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Design & Research",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8417456,
-      "updated_at": "2026-12-02T19:36:40-05:00",
-      "requisition_id": "R11808",
-      "title": "Research Operations Lead",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-02T19:36:40-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3640,11 +3818,100 @@
         }
       ],
       "id": 8417457,
-      "updated_at": "2026-12-02T19:36:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11808",
       "title": "Research Operations Lead",
       "company_name": "Dropbox",
       "first_published": "2026-12-02T19:36:43-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8417456?gh_jid=8417456",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3632801,
+      "location": {
+        "name": "Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "Design Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Design Operations",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Design & Research",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8417456,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11808",
+      "title": "Research Operations Lead",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-02T19:36:40-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3729,7 +3996,7 @@
         }
       ],
       "id": 8328537,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11760",
       "title": "Security Engineer, IAM",
       "company_name": "Dropbox",
@@ -3818,100 +4085,11 @@
         }
       ],
       "id": 8328534,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11760",
       "title": "Security Engineer, IAM",
       "company_name": "Dropbox",
       "first_published": "2026-11-10T14:18:06-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8328568?gh_jid=8328568",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3600107,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Security",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC3",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8328568,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11755",
-      "title": "Security Engineer, Offensive Security",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-23T16:17:13-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3996,7 +4174,7 @@
         }
       ],
       "id": 8328573,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11755",
       "title": "Security Engineer, Offensive Security",
       "company_name": "Dropbox",
@@ -4005,7 +4183,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://jobs.dropbox.com/listing/8359398?gh_jid=8359398",
+      "absolute_url": "https://jobs.dropbox.com/listing/8328568?gh_jid=8328568",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -4018,7 +4196,7 @@
       ],
       "education": "education_required",
       "employment": "employment_required",
-      "internal_job_id": 3612676,
+      "internal_job_id": 3600107,
       "location": {
         "name": "Remote - US: Select locations"
       },
@@ -4026,7 +4204,7 @@
         {
           "id": 397108,
           "name": "Recruiting Team Responsible",
-          "value": "GCO Recruiting",
+          "value": "Engineering Recruiting",
           "value_type": "single_select"
         },
         {
@@ -4062,34 +4240,34 @@
         {
           "id": 3465818,
           "name": "Location Cost Tier",
-          "value": "High",
+          "value": "Mid",
           "value_type": "single_select"
         },
         {
           "id": 696737,
           "name": "Skillset",
-          "value": "Core Sales",
+          "value": "Security",
           "value_type": "single_select"
         },
         {
           "id": 113830,
           "name": "Dropboxer Level",
-          "value": "IC4",
+          "value": "IC3",
           "value_type": "single_select"
         },
         {
           "id": 54678,
           "name": "Career Page Allocation",
-          "value": "Sales",
+          "value": "Engineering",
           "value_type": "single_select"
         }
       ],
-      "id": 8359398,
-      "updated_at": "2026-12-10T11:16:21-05:00",
-      "requisition_id": "R11779",
-      "title": "Senior Account Executive",
+      "id": 8328568,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11755",
+      "title": "Security Engineer, Offensive Security",
       "company_name": "Dropbox",
-      "first_published": "2026-11-16T13:56:40-05:00",
+      "first_published": "2026-11-23T16:17:13-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4174,100 +4352,11 @@
         }
       ],
       "id": 8353167,
-      "updated_at": "2026-12-02T15:30:42-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11767",
       "title": "Senior Account Executive - ANZ",
       "company_name": "Dropbox",
       "first_published": "2026-11-16T08:19:41-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3589394,
-      "location": {
-        "name": "Remote - Canada: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Niche",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Corporate IT Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8301490,
-      "updated_at": "2026-12-10T16:21:37-05:00",
-      "requisition_id": "R11732",
-      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-10T16:21:37-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4352,11 +4441,100 @@
         }
       ],
       "id": 8301489,
-      "updated_at": "2026-12-10T16:21:39-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11732",
       "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
       "company_name": "Dropbox",
       "first_published": "2026-12-10T16:21:39-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3589394,
+      "location": {
+        "name": "Remote - Canada: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "Engineering Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Corporate IT Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8301490,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11732",
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-10T16:21:37-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4441,11 +4619,100 @@
         }
       ],
       "id": 8328520,
-      "updated_at": "2026-12-07T10:30:05-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11754",
       "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
       "company_name": "Dropbox",
       "first_published": "2026-11-18T10:52:18-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3600100,
+      "location": {
+        "name": "Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Corporate IT Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8328529,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11753",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-01T00:15:11-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4530,7 +4797,7 @@
         }
       ],
       "id": 8328519,
-      "updated_at": "2026-12-07T10:29:44-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11754",
       "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
       "company_name": "Dropbox",
@@ -4619,100 +4886,11 @@
         }
       ],
       "id": 8328530,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11753",
       "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
       "company_name": "Dropbox",
       "first_published": "2026-12-01T00:15:14-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3600100,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Niche",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Corporate IT Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8328529,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11753",
-      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-01T00:15:11-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4797,7 +4975,7 @@
         }
       ],
       "id": 6330333,
-      "updated_at": "2026-12-09T13:42:20-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "PARENT",
       "title": "Senior Backend Product Software Engineer",
       "company_name": "Dropbox",
@@ -4886,7 +5064,7 @@
         }
       ],
       "id": 8430013,
-      "updated_at": "2026-12-04T12:52:16-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11800",
       "title": "Senior Business Development Manager",
       "company_name": "Dropbox",
@@ -4975,7 +5153,7 @@
         }
       ],
       "id": 8356939,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11774",
       "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
       "company_name": "Dropbox",
@@ -5064,7 +5242,7 @@
         }
       ],
       "id": 8356942,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11774",
       "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
       "company_name": "Dropbox",
@@ -5153,100 +5331,11 @@
         }
       ],
       "id": 8356941,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11774",
       "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
       "company_name": "Dropbox",
       "first_published": "2026-11-12T12:56:51-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3581494,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "ITS, Niche",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8280093,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11727",
-      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-      "company_name": "Dropbox",
-      "first_published": "2026-10-16T15:01:58-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5331,7 +5420,7 @@
         }
       ],
       "id": 8280094,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11727",
       "title": "Senior Corporate Enterprise Platform Engineer, Windows",
       "company_name": "Dropbox",
@@ -5340,7 +5429,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026",
+      "absolute_url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -5353,15 +5442,15 @@
       ],
       "education": "education_required",
       "employment": "employment_required",
-      "internal_job_id": 3641360,
+      "internal_job_id": 3581494,
       "location": {
-        "name": "Remote - Canada: Select locations"
+        "name": "Remote - US: Select locations"
       },
       "metadata": [
         {
           "id": 397108,
           "name": "Recruiting Team Responsible",
-          "value": "G&A Recruiting",
+          "value": "Engineering Recruiting",
           "value_type": "single_select"
         },
         {
@@ -5403,7 +5492,7 @@
         {
           "id": 696737,
           "name": "Skillset",
-          "value": "CX Engineer",
+          "value": "ITS, Niche",
           "value_type": "single_select"
         },
         {
@@ -5415,16 +5504,16 @@
         {
           "id": 54678,
           "name": "Career Page Allocation",
-          "value": "Customer Experience and Success",
+          "value": "Engineering",
           "value_type": "single_select"
         }
       ],
-      "id": 8430026,
-      "updated_at": "2026-12-07T16:33:26-05:00",
-      "requisition_id": "R11803",
-      "title": "Senior Developer Support Engineer, Object Storage",
+      "id": 8280093,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11727",
+      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
       "company_name": "Dropbox",
-      "first_published": "2026-12-04T11:44:10-05:00",
+      "first_published": "2026-10-16T15:01:58-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5509,7 +5598,7 @@
         }
       ],
       "id": 8430025,
-      "updated_at": "2026-12-07T16:33:38-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11803",
       "title": "Senior Developer Support Engineer, Object Storage",
       "company_name": "Dropbox",
@@ -5518,7 +5607,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745",
+      "absolute_url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -5531,15 +5620,15 @@
       ],
       "education": "education_required",
       "employment": "employment_required",
-      "internal_job_id": 3630005,
+      "internal_job_id": 3641360,
       "location": {
-        "name": "Remote - US: Select locations"
+        "name": "Remote - Canada: Select locations"
       },
       "metadata": [
         {
           "id": 397108,
           "name": "Recruiting Team Responsible",
-          "value": "GCO Recruiting",
+          "value": "G&A Recruiting",
           "value_type": "single_select"
         },
         {
@@ -5581,28 +5670,28 @@
         {
           "id": 696737,
           "name": "Skillset",
-          "value": "Marketing, Niche",
+          "value": "CX Engineer",
           "value_type": "single_select"
         },
         {
           "id": 113830,
           "name": "Dropboxer Level",
-          "value": "MGR5",
+          "value": "IC4",
           "value_type": "single_select"
         },
         {
           "id": 54678,
           "name": "Career Page Allocation",
-          "value": "Marketing",
+          "value": "Customer Experience and Success",
           "value_type": "single_select"
         }
       ],
-      "id": 8411745,
-      "updated_at": "2026-12-04T17:03:52-05:00",
-      "requisition_id": "R11790",
-      "title": "Senior Field Event Marketing Manager",
+      "id": 8430026,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11803",
+      "title": "Senior Developer Support Engineer, Object Storage",
       "company_name": "Dropbox",
-      "first_published": "2026-12-04T17:03:52-05:00",
+      "first_published": "2026-12-04T11:44:10-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5687,11 +5776,100 @@
         }
       ],
       "id": 8411746,
-      "updated_at": "2026-12-04T17:03:50-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11790",
       "title": "Senior Field Event Marketing Manager",
       "company_name": "Dropbox",
       "first_published": "2026-12-04T17:03:50-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3630005,
+      "location": {
+        "name": "Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "GCO Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Marketing, Niche",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "MGR5",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Marketing",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8411745,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11790",
+      "title": "Senior Field Event Marketing Manager",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-04T17:03:52-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5776,278 +5954,11 @@
         }
       ],
       "id": 8371077,
-      "updated_at": "2026-12-03T07:44:13-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11752",
       "title": "Senior Full Stack Product Software Engineer, Application Platform",
       "company_name": "Dropbox",
       "first_published": "2026-12-03T07:44:13-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8371054?gh_jid=8371054",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3600093,
-      "location": {
-        "name": "Remote - Poland"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "International EPD",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": "Eng - 3020459",
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Low",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Product SWE FS",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8371054,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "R11752",
-      "title": "Senior Full Stack Product Software Engineer, Application Platform",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-19T08:19:18-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/6333181?gh_jid=6333181",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 2225690,
-      "location": {
-        "name": "Remote - Poland"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "International EPD",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Infra SWE",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 6333181,
-      "updated_at": "2026-12-01T12:09:43-05:00",
-      "requisition_id": "PARENT",
-      "title": "Senior Infrastructure Software Engineer",
-      "company_name": "Dropbox",
-      "first_published": "2025-07-16T10:24:34-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8430063?gh_jid=8430063",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3641369,
-      "location": {
-        "name": "Remote - Canada: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "GCO Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Product Marketing Manager",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Marketing",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8430063,
-      "updated_at": "2026-12-02T12:10:52-05:00",
-      "requisition_id": "R11816",
-      "title": "Senior Product Manager, Web Experience",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-02T12:10:52-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6132,11 +6043,100 @@
         }
       ],
       "id": 8430062,
-      "updated_at": "2026-12-02T12:10:55-05:00",
+      "updated_at": "2026-12-11T17:46:12-05:00",
       "requisition_id": "R11816",
       "title": "Senior Product Manager, Web Experience",
       "company_name": "Dropbox",
       "first_published": "2026-12-02T12:10:55-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8430063?gh_jid=8430063",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3641369,
+      "location": {
+        "name": "Remote - Canada: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "GCO Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Product Marketing Manager",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Marketing",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8430063,
+      "updated_at": "2026-12-11T17:46:12-05:00",
+      "requisition_id": "R11816",
+      "title": "Senior Product Manager, Web Experience",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-02T12:10:52-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6221,7 +6221,7 @@
         }
       ],
       "id": 8405839,
-      "updated_at": "2026-12-02T15:43:48-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11786",
       "title": "Senior Program Manager, Talent Acquisition Strategy",
       "company_name": "Dropbox",
@@ -6310,100 +6310,11 @@
         }
       ],
       "id": 8405840,
-      "updated_at": "2026-12-02T15:43:44-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11786",
       "title": "Senior Program Manager, Talent Acquisition Strategy",
       "company_name": "Dropbox",
       "first_published": "2026-12-02T11:12:12-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8328546?gh_jid=8328546",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3600103,
-      "location": {
-        "name": "Remote - US: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "Mid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Security",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8328546,
-      "updated_at": "2026-12-07T14:15:43-05:00",
-      "requisition_id": "R11759",
-      "title": "Senior Security Engineer, AI Security",
-      "company_name": "Dropbox",
-      "first_published": "2026-11-10T12:56:11-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6488,11 +6399,100 @@
         }
       ],
       "id": 8328549,
-      "updated_at": "2026-12-07T14:15:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11759",
       "title": "Senior Security Engineer, AI Security",
       "company_name": "Dropbox",
       "first_published": "2026-11-10T12:56:16-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8328546?gh_jid=8328546",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3600103,
+      "location": {
+        "name": "Remote - US: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "Engineering Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "Mid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "Security",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8328546,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11759",
+      "title": "Senior Security Engineer, AI Security",
+      "company_name": "Dropbox",
+      "first_published": "2026-11-10T12:56:11-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6577,7 +6577,7 @@
         }
       ],
       "id": 8328556,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11756",
       "title": "Senior Security Engineer, Offensive Security",
       "company_name": "Dropbox",
@@ -6666,7 +6666,7 @@
         }
       ],
       "id": 8328561,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11756",
       "title": "Senior Security Engineer, Offensive Security ",
       "company_name": "Dropbox",
@@ -6755,7 +6755,7 @@
         }
       ],
       "id": 8411560,
-      "updated_at": "2026-12-07T14:15:45-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11794",
       "title": "Senior Solutions Engineer",
       "company_name": "Dropbox",
@@ -6844,7 +6844,7 @@
         }
       ],
       "id": 8430006,
-      "updated_at": "2026-12-04T12:52:58-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11799",
       "title": "Senior Venture Capital & Private Equity Partnerships Manager",
       "company_name": "Dropbox",
@@ -6933,7 +6933,7 @@
         }
       ],
       "id": 8328496,
-      "updated_at": "2026-12-03T03:47:04-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11746",
       "title": "Software Asset Management Analyst",
       "company_name": "Dropbox",
@@ -7022,7 +7022,7 @@
         }
       ],
       "id": 8328497,
-      "updated_at": "2026-12-03T03:48:40-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11746",
       "title": "Software Asset Management Analyst",
       "company_name": "Dropbox",
@@ -7111,7 +7111,7 @@
         }
       ],
       "id": 8443107,
-      "updated_at": "2026-12-09T18:28:11-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11834",
       "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
       "company_name": "Dropbox",
@@ -7200,189 +7200,11 @@
         }
       ],
       "id": 8443111,
-      "updated_at": "2026-12-09T18:28:50-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11834",
       "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
       "company_name": "Dropbox",
       "first_published": "2026-12-09T18:28:50-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8469722?gh_jid=8469722",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3671057,
-      "location": {
-        "name": "Remote - US: All locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "High",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Infra SWE",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC5",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8469722,
-      "updated_at": "2026-12-09T14:47:40-05:00",
-      "requisition_id": "R11849",
-      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-09T14:47:40-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8469718?gh_jid=8469718",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3671056,
-      "location": {
-        "name": "Remote - Canada: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "Engineering Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "High",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "Infra SWE",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC5",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8469718,
-      "updated_at": "2026-12-09T14:48:08-05:00",
-      "requisition_id": "R11848",
-      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-09T14:48:08-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7467,7 +7289,7 @@
         }
       ],
       "id": 8469714,
-      "updated_at": "2026-12-09T14:48:03-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11848",
       "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
       "company_name": "Dropbox",
@@ -7476,7 +7298,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://jobs.dropbox.com/listing/8469726?gh_jid=8469726",
+      "absolute_url": "https://jobs.dropbox.com/listing/8469718?gh_jid=8469718",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -7489,7 +7311,7 @@
       ],
       "education": "education_required",
       "employment": "employment_required",
-      "internal_job_id": 3671057,
+      "internal_job_id": 3671056,
       "location": {
         "name": "Remote - Canada: Select locations"
       },
@@ -7555,12 +7377,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8469726,
-      "updated_at": "2026-12-09T14:47:42-05:00",
-      "requisition_id": "R11849",
+      "id": 8469718,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11848",
       "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
       "company_name": "Dropbox",
-      "first_published": "2026-12-09T14:47:42-05:00",
+      "first_published": "2026-12-09T14:48:08-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7645,7 +7467,7 @@
         }
       ],
       "id": 8417417,
-      "updated_at": "2026-12-07T18:18:42-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11806",
       "title": "Staff Product Designer",
       "company_name": "Dropbox",
@@ -7734,7 +7556,7 @@
         }
       ],
       "id": 8417420,
-      "updated_at": "2026-12-07T18:18:45-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11806",
       "title": "Staff Product Designer",
       "company_name": "Dropbox",
@@ -7823,7 +7645,7 @@
         }
       ],
       "id": 8430106,
-      "updated_at": "2026-12-04T09:09:31-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11822",
       "title": "Strategic Account Executive, DBX Platform",
       "company_name": "Dropbox",
@@ -7912,7 +7734,7 @@
         }
       ],
       "id": 8430521,
-      "updated_at": "2026-12-09T09:56:14-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11821",
       "title": "Strategic Program Manager, GTM Growth",
       "company_name": "Dropbox",
@@ -8001,100 +7823,11 @@
         }
       ],
       "id": 8430522,
-      "updated_at": "2026-12-09T09:56:16-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11821",
       "title": "Strategic Program Manager, GTM Growth ",
       "company_name": "Dropbox",
       "first_published": "2026-12-09T09:56:16-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "employment": "employment_required",
-      "internal_job_id": 3629938,
-      "location": {
-        "name": "Remote - Canada: Select locations"
-      },
-      "metadata": [
-        {
-          "id": 397108,
-          "name": "Recruiting Team Responsible",
-          "value": "G&A Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 1993612,
-          "name": "Weighted Value",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397072,
-          "name": "Parent Job ID",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 397073,
-          "name": "Active Until Date",
-          "value": "",
-          "value_type": "date"
-        },
-        {
-          "id": 31703,
-          "name": "Employment Type",
-          "value": "Regular",
-          "value_type": "single_select"
-        },
-        {
-          "id": 29942941,
-          "name": "Time Type",
-          "value": "Full Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 3465818,
-          "name": "Location Cost Tier",
-          "value": "High",
-          "value_type": "single_select"
-        },
-        {
-          "id": 696737,
-          "name": "Skillset",
-          "value": "CX Support Specialist",
-          "value_type": "single_select"
-        },
-        {
-          "id": 113830,
-          "name": "Dropboxer Level",
-          "value": "IC4",
-          "value_type": "single_select"
-        },
-        {
-          "id": 54678,
-          "name": "Career Page Allocation",
-          "value": "Customer Experience and Success",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8411611,
-      "updated_at": "2026-12-03T18:48:13-05:00",
-      "requisition_id": "R11797",
-      "title": "Technical Account Manager",
-      "company_name": "Dropbox",
-      "first_published": "2026-12-03T18:48:13-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8179,11 +7912,100 @@
         }
       ],
       "id": 8411607,
-      "updated_at": "2026-12-03T18:46:15-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11797",
       "title": "Technical Account Manager",
       "company_name": "Dropbox",
       "first_published": "2026-12-03T18:46:15-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "employment": "employment_required",
+      "internal_job_id": 3629938,
+      "location": {
+        "name": "Remote - Canada: Select locations"
+      },
+      "metadata": [
+        {
+          "id": 397108,
+          "name": "Recruiting Team Responsible",
+          "value": "G&A Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 1993612,
+          "name": "Weighted Value",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397072,
+          "name": "Parent Job ID",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 397073,
+          "name": "Active Until Date",
+          "value": "",
+          "value_type": "date"
+        },
+        {
+          "id": 31703,
+          "name": "Employment Type",
+          "value": "Regular",
+          "value_type": "single_select"
+        },
+        {
+          "id": 29942941,
+          "name": "Time Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 3465818,
+          "name": "Location Cost Tier",
+          "value": "High",
+          "value_type": "single_select"
+        },
+        {
+          "id": 696737,
+          "name": "Skillset",
+          "value": "CX Support Specialist",
+          "value_type": "single_select"
+        },
+        {
+          "id": 113830,
+          "name": "Dropboxer Level",
+          "value": "IC4",
+          "value_type": "single_select"
+        },
+        {
+          "id": 54678,
+          "name": "Career Page Allocation",
+          "value": "Customer Experience and Success",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8411611,
+      "updated_at": "2026-12-11T13:03:00-05:00",
+      "requisition_id": "R11797",
+      "title": "Technical Account Manager",
+      "company_name": "Dropbox",
+      "first_published": "2026-12-03T18:48:13-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8268,7 +8090,7 @@
         }
       ],
       "id": 8359352,
-      "updated_at": "2026-12-01T12:09:43-05:00",
+      "updated_at": "2026-12-11T13:03:00-05:00",
       "requisition_id": "R11761",
       "title": "Technical Architect",
       "company_name": "Dropbox",
@@ -8278,6 +8100,6 @@
     }
   ],
   "meta": {
-    "total": 93
+    "total": 91
   }
 }
