@@ -1,6 +1,47 @@
 {
   "jobs": [
     {
+      "absolute_url": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3678334,
+      "location": {
+        "name": "Berlin, Germany"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Hybrid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8485116,
+      "updated_at": "2026-12-15T20:22:24-05:00",
+      "requisition_id": "968",
+      "title": "Account Executive",
+      "company_name": "Airbnb",
+      "first_published": "2026-12-14T10:42:07-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Account Executive",
+      "role_category": "Account Executive"
+    },
+    {
       "absolute_url": "https://careers.airbnb.com/positions/8485188?gh_jid=8485188",
       "data_compliance": [
         {
@@ -77,47 +118,6 @@
       "title": "Account Executive",
       "company_name": "Airbnb",
       "first_published": "2026-12-14T10:20:24-05:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Account Executive",
-      "role_category": "Account Executive"
-    },
-    {
-      "absolute_url": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3678334,
-      "location": {
-        "name": "Berlin, Germany"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Hybrid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8485116,
-      "updated_at": "2026-12-15T20:22:24-05:00",
-      "requisition_id": "968",
-      "title": "Account Executive",
-      "company_name": "Airbnb",
-      "first_published": "2026-12-14T10:42:07-05:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Account Executive",
@@ -525,7 +525,7 @@
         }
       ],
       "id": 8385577,
-      "updated_at": "2026-12-09T15:52:56-05:00",
+      "updated_at": "2026-12-16T09:29:51-05:00",
       "requisition_id": "REQ53127",
       "title": "Communications Manager, Trust",
       "company_name": "Airbnb",
@@ -1151,47 +1151,6 @@
       "role_category": "Other"
     },
     {
-      "absolute_url": "https://careers.airbnb.com/positions/8444340?gh_jid=8444340",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3651008,
-      "location": {
-        "name": "Barcelona, Madrid"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Hybrid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8444340,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "ONE",
-      "title": "Hotels Country Lead",
-      "company_name": "Airbnb",
-      "first_published": "2026-12-04T04:35:55-05:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Hotels Country Lead",
-      "role_category": "Legal Counsel"
-    },
-    {
       "absolute_url": "https://careers.airbnb.com/positions/8444243?gh_jid=8444243",
       "data_compliance": [
         {
@@ -1227,6 +1186,47 @@
       "title": "Hotels Country Lead",
       "company_name": "Airbnb",
       "first_published": "2026-12-04T04:35:31-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Hotels Country Lead",
+      "role_category": "Legal Counsel"
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8444340?gh_jid=8444340",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3651008,
+      "location": {
+        "name": "Barcelona, Madrid"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Hybrid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8444340,
+      "updated_at": "2026-12-09T15:52:56-05:00",
+      "requisition_id": "ONE",
+      "title": "Hotels Country Lead",
+      "company_name": "Airbnb",
+      "first_published": "2026-12-04T04:35:55-05:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Hotels Country Lead",
@@ -1469,8 +1469,8 @@
         }
       ],
       "id": 8431597,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "MULTI",
+      "updated_at": "2026-12-16T14:57:16-05:00",
+      "requisition_id": "981",
       "title": "Legal Intern, General Counsel",
       "company_name": "Airbnb",
       "first_published": "2026-12-01T12:12:22-05:00",
@@ -1618,7 +1618,7 @@
       ],
       "internal_job_id": 3389180,
       "location": {
-        "name": "China"
+        "name": "Beijing, China"
       },
       "metadata": [
         {
@@ -1635,7 +1635,7 @@
         }
       ],
       "id": 7716341,
-      "updated_at": "2026-12-09T15:52:56-05:00",
+      "updated_at": "2026-12-16T03:33:34-05:00",
       "requisition_id": "866",
       "title": "Machine Learning Engineer, Assistance Engineering",
       "company_name": "Airbnb",
@@ -2087,8 +2087,8 @@
         }
       ],
       "id": 8056124,
-      "updated_at": "2026-12-15T18:57:45-05:00",
-      "requisition_id": "MULTI",
+      "updated_at": "2026-12-16T14:14:14-05:00",
+      "requisition_id": "977",
       "title": "Marketing Operations Lead",
       "company_name": "Airbnb",
       "first_published": "2026-07-22T20:42:16-04:00",
@@ -2098,7 +2098,7 @@
       "role_category": "Marketing Manager"
     },
     {
-      "absolute_url": "https://careers.airbnb.com/positions/8336893?gh_jid=8336893",
+      "absolute_url": "https://careers.airbnb.com/positions/8260010?gh_jid=8260010",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2109,15 +2109,15 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3603632,
+      "internal_job_id": 3574081,
       "location": {
-        "name": "London, United Kingdom"
+        "name": "South Carolina, United States"
       },
       "metadata": [
         {
           "id": 10216612,
           "name": "Workplace Type",
-          "value": "Onsite",
+          "value": "Remote",
           "value_type": "single_select"
         },
         {
@@ -2127,12 +2127,53 @@
           "value_type": "yes_no"
         }
       ],
-      "id": 8336893,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "REQ52984",
+      "id": 8260010,
+      "updated_at": "2026-12-11T13:12:00-05:00",
+      "requisition_id": "REQ52692",
       "title": "Market Manager",
       "company_name": "Airbnb",
-      "first_published": "2026-10-30T11:22:53-04:00",
+      "first_published": "2026-10-06T21:49:35-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Market Manager",
+      "role_category": "Marketing Manager"
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8485894?gh_jid=8485894",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3678553,
+      "location": {
+        "name": "Tennessee, United States"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Remote",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8485894,
+      "updated_at": "2026-12-16T14:08:52-05:00",
+      "requisition_id": "REQ53379",
+      "title": "Market Manager",
+      "company_name": "Airbnb",
+      "first_published": "2026-12-16T13:58:59-05:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Market Manager",
@@ -2303,47 +2344,6 @@
       "role_category": "Marketing Manager"
     },
     {
-      "absolute_url": "https://careers.airbnb.com/positions/8260010?gh_jid=8260010",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3574081,
-      "location": {
-        "name": "South Carolina, United States"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Remote",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8260010,
-      "updated_at": "2026-12-11T13:12:00-05:00",
-      "requisition_id": "REQ52692",
-      "title": "Market Manager",
-      "company_name": "Airbnb",
-      "first_published": "2026-10-06T21:49:35-04:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Market Manager",
-      "role_category": "Marketing Manager"
-    },
-    {
       "absolute_url": "https://careers.airbnb.com/positions/8260061?gh_jid=8260061",
       "data_compliance": [
         {
@@ -2379,6 +2379,47 @@
       "title": "Market Manager",
       "company_name": "Airbnb",
       "first_published": "2026-10-06T21:50:51-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Market Manager",
+      "role_category": "Marketing Manager"
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8336893?gh_jid=8336893",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3603632,
+      "location": {
+        "name": "London, United Kingdom"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Onsite",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8336893,
+      "updated_at": "2026-12-09T15:52:56-05:00",
+      "requisition_id": "REQ52984",
+      "title": "Market Manager",
+      "company_name": "Airbnb",
+      "first_published": "2026-10-30T11:22:53-04:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Market Manager",
@@ -2960,47 +3001,6 @@
       "role_category": "Finance Analyst"
     },
     {
-      "absolute_url": "https://careers.airbnb.com/positions/8275416?gh_jid=8275416",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3580369,
-      "location": {
-        "name": "United States "
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Remote",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8275416,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "REQ52840",
-      "title": "Principal, Strategic Finance & Analytics, Technology",
-      "company_name": "Airbnb",
-      "first_published": "2026-10-13T11:45:04-04:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Principal, Strategic Finance & Analytics, Technology",
-      "role_category": "Finance Analyst"
-    },
-    {
       "absolute_url": "https://careers.airbnb.com/positions/8231431?gh_jid=8231431",
       "data_compliance": [
         {
@@ -3411,47 +3411,6 @@
       "role_category": "Recruiter"
     },
     {
-      "absolute_url": "https://careers.airbnb.com/positions/8358646?gh_jid=8358646",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3612422,
-      "location": {
-        "name": "London, United Kingdom"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Hybrid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8358646,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "REQ53009",
-      "title": "Regulatory Strategy and Operations Lead, Cities",
-      "company_name": "Airbnb",
-      "first_published": "2026-11-06T10:36:11-05:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Regulatory Strategy and Operations Lead, Cities",
-      "role_category": "Operations Manager"
-    },
-    {
       "absolute_url": "https://careers.airbnb.com/positions/8358671?gh_jid=8358671",
       "data_compliance": [
         {
@@ -3487,6 +3446,47 @@
       "title": "Regulatory Strategy and Operations Lead, Cities",
       "company_name": "Airbnb",
       "first_published": "2026-11-06T10:36:13-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Regulatory Strategy and Operations Lead, Cities",
+      "role_category": "Operations Manager"
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8358646?gh_jid=8358646",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3612422,
+      "location": {
+        "name": "London, United Kingdom"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Hybrid",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8358646,
+      "updated_at": "2026-12-09T15:52:56-05:00",
+      "requisition_id": "REQ53009",
+      "title": "Regulatory Strategy and Operations Lead, Cities",
+      "company_name": "Airbnb",
+      "first_published": "2026-11-06T10:36:11-05:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Regulatory Strategy and Operations Lead, Cities",
@@ -4222,7 +4222,7 @@
         }
       ],
       "id": 8402949,
-      "updated_at": "2026-12-09T15:52:56-05:00",
+      "updated_at": "2026-12-16T12:09:16-05:00",
       "requisition_id": "REQ53209",
       "title": "Senior Financial Operations Manager, Vendor Operations",
       "company_name": "Airbnb",
@@ -4274,6 +4274,47 @@
       "role_category": "Engineering Manager"
     },
     {
+      "absolute_url": "https://careers.airbnb.com/positions/8495251?gh_jid=8495251",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3646826,
+      "location": {
+        "name": "San Francisco, CA"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Remote",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8495251,
+      "updated_at": "2026-12-16T12:16:19-05:00",
+      "requisition_id": "REQ53375",
+      "title": "Senior Integration Engineer",
+      "company_name": "Airbnb",
+      "first_published": "2026-12-16T12:12:32-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Senior Integration Engineer",
+      "role_category": "Solutions Engineer"
+    },
+    {
       "absolute_url": "https://careers.airbnb.com/positions/8438314?gh_jid=8438314",
       "data_compliance": [
         {
@@ -4304,8 +4345,8 @@
         }
       ],
       "id": 8438314,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "ONE",
+      "updated_at": "2026-12-16T12:12:45-05:00",
+      "requisition_id": "REQ53375",
       "title": "Senior Integration Engineer",
       "company_name": "Airbnb",
       "first_published": "2026-12-03T13:01:12-05:00",
@@ -4313,88 +4354,6 @@
       "application_deadline": null,
       "raw_title": "Senior Integration Engineer",
       "role_category": "Solutions Engineer"
-    },
-    {
-      "absolute_url": "https://careers.airbnb.com/positions/8383090?gh_jid=8383090",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3618237,
-      "location": {
-        "name": "Amsterdam, Netherlands"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Onsite",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8383090,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "REQ53082",
-      "title": "Senior Key Accounts Manager",
-      "company_name": "Airbnb",
-      "first_published": "2026-11-12T10:32:59-05:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Senior Key Accounts Manager",
-      "role_category": "Account Executive"
-    },
-    {
-      "absolute_url": "https://careers.airbnb.com/positions/8383070?gh_jid=8383070",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3618237,
-      "location": {
-        "name": "London, United Kingdom"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Onsite",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8383070,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "REQ53082",
-      "title": "Senior Key Accounts Manager",
-      "company_name": "Airbnb",
-      "first_published": "2026-11-12T10:32:55-05:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Senior Key Accounts Manager",
-      "role_category": "Account Executive"
     },
     {
       "absolute_url": "https://careers.airbnb.com/positions/8382875?gh_jid=8382875",
@@ -4479,6 +4438,47 @@
       "role_category": "Account Executive"
     },
     {
+      "absolute_url": "https://careers.airbnb.com/positions/8383070?gh_jid=8383070",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3618237,
+      "location": {
+        "name": "London, United Kingdom"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Onsite",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8383070,
+      "updated_at": "2026-12-09T15:52:56-05:00",
+      "requisition_id": "REQ53082",
+      "title": "Senior Key Accounts Manager",
+      "company_name": "Airbnb",
+      "first_published": "2026-11-12T10:32:55-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Senior Key Accounts Manager",
+      "role_category": "Account Executive"
+    },
+    {
       "absolute_url": "https://careers.airbnb.com/positions/8383084?gh_jid=8383084",
       "data_compliance": [
         {
@@ -4514,6 +4514,47 @@
       "title": "Senior Key Accounts Manager",
       "company_name": "Airbnb",
       "first_published": "2026-11-12T10:32:57-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Senior Key Accounts Manager",
+      "role_category": "Account Executive"
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8383090?gh_jid=8383090",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3618237,
+      "location": {
+        "name": "Amsterdam, Netherlands"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Onsite",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8383090,
+      "updated_at": "2026-12-09T15:52:56-05:00",
+      "requisition_id": "REQ53082",
+      "title": "Senior Key Accounts Manager",
+      "company_name": "Airbnb",
+      "first_published": "2026-11-12T10:32:59-05:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Senior Key Accounts Manager",
@@ -4574,7 +4615,7 @@
       ],
       "internal_job_id": 3461640,
       "location": {
-        "name": "China"
+        "name": "Beijing, China"
       },
       "metadata": [
         {
@@ -4591,7 +4632,7 @@
         }
       ],
       "id": 7975743,
-      "updated_at": "2026-12-15T13:44:47-05:00",
+      "updated_at": "2026-12-16T03:34:15-05:00",
       "requisition_id": "903",
       "title": "Senior Machine Learning Engineer, Assistance Engineering",
       "company_name": "Airbnb",
@@ -5001,8 +5042,8 @@
         }
       ],
       "id": 7587869,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "MULTI",
+      "updated_at": "2026-12-16T14:49:29-05:00",
+      "requisition_id": "980",
       "title": "Senior Market Manager, Hotels",
       "company_name": "Airbnb",
       "first_published": "2026-02-04T20:53:32-05:00",
@@ -5256,47 +5297,6 @@
       "application_deadline": null,
       "raw_title": "Senior Program Manager, Design",
       "role_category": "Program Manager"
-    },
-    {
-      "absolute_url": "https://careers.airbnb.com/positions/8412834?gh_jid=8412834",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3630510,
-      "location": {
-        "name": "United States"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Hybrid",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8412834,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "REQ53211",
-      "title": "Senior Program Operations Manager",
-      "company_name": "Airbnb",
-      "first_published": "2026-11-30T12:15:28-05:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Senior Program Operations Manager",
-      "role_category": "Operations Manager"
     },
     {
       "absolute_url": "https://careers.airbnb.com/positions/8374537?gh_jid=8374537",
@@ -5944,7 +5944,7 @@
         }
       ],
       "id": 8403001,
-      "updated_at": "2026-12-09T15:52:56-05:00",
+      "updated_at": "2026-12-16T12:08:53-05:00",
       "requisition_id": "REQ53210",
       "title": "Senior Vendor Operations Manager",
       "company_name": "Airbnb",
@@ -6069,8 +6069,8 @@
         }
       ],
       "id": 7230257,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "MULTI",
+      "updated_at": "2026-12-16T12:18:00-05:00",
+      "requisition_id": "975",
       "title": "Sp\u00e9cialiste au Support Premium",
       "company_name": "Airbnb",
       "first_published": "2025-09-04T17:31:04-04:00",
@@ -6094,7 +6094,7 @@
       "education": "education_required",
       "internal_job_id": 3633029,
       "location": {
-        "name": "Montr\u00e9al, Canada / Toronto, Canada / Vancouver, Canada"
+        "name": "Montr\u00e9al, Canada / Toronto, Canada"
       },
       "metadata": [
         {
@@ -6111,7 +6111,7 @@
         }
       ],
       "id": 8417975,
-      "updated_at": "2026-12-09T15:52:56-05:00",
+      "updated_at": "2026-12-16T13:54:34-05:00",
       "requisition_id": "REQ53257",
       "title": "Sp\u00e9cialiste au Support Premium (Italien)",
       "company_name": "Airbnb",
@@ -6136,7 +6136,7 @@
       "education": "education_required",
       "internal_job_id": 3303487,
       "location": {
-        "name": "Canada"
+        "name": "Montreal, Canada"
       },
       "metadata": [
         {
@@ -6153,7 +6153,7 @@
         }
       ],
       "id": 7417294,
-      "updated_at": "2026-12-10T15:35:05-05:00",
+      "updated_at": "2026-12-16T14:58:46-05:00",
       "requisition_id": "881",
       "title": "Sp\u00e9cialiste, S\u00e9curit\u00e9",
       "company_name": "Airbnb",
@@ -6669,7 +6669,7 @@
       ],
       "internal_job_id": 3599094,
       "location": {
-        "name": "United States"
+        "name": "San Francisco Bay Area, CA"
       },
       "metadata": [
         {
@@ -6686,7 +6686,7 @@
         }
       ],
       "id": 8325753,
-      "updated_at": "2026-12-09T15:52:56-05:00",
+      "updated_at": "2026-12-16T11:46:13-05:00",
       "requisition_id": "REQ52801",
       "title": "Staff Software Engineer, Prototyping Platform (Full Stack)",
       "company_name": "Airbnb",
@@ -6710,7 +6710,7 @@
       ],
       "internal_job_id": 3662807,
       "location": {
-        "name": "United States"
+        "name": "San Francisco Bay Area, CA"
       },
       "metadata": [
         {
@@ -6727,7 +6727,7 @@
         }
       ],
       "id": 8458256,
-      "updated_at": "2026-12-14T14:02:58-05:00",
+      "updated_at": "2026-12-16T11:44:52-05:00",
       "requisition_id": "REQ53284",
       "title": "Staff Technical Program Manager, App & Cloud Infrastructure",
       "company_name": "Airbnb",
@@ -6852,8 +6852,8 @@
         }
       ],
       "id": 6852954,
-      "updated_at": "2026-12-09T15:52:56-05:00",
-      "requisition_id": "MULTI",
+      "updated_at": "2026-12-16T12:18:00-05:00",
+      "requisition_id": "975",
       "title": "Support Specialist, Premium ",
       "company_name": "Airbnb",
       "first_published": "2025-04-30T20:20:40-04:00",
@@ -6877,7 +6877,7 @@
       "education": "education_required",
       "internal_job_id": 3633029,
       "location": {
-        "name": "Montr\u00e9al, Canada / Toronto, Canada / Vancouver, Canada"
+        "name": "Montreal, Canada / Toronto, Canada"
       },
       "metadata": [
         {
@@ -6894,7 +6894,7 @@
         }
       ],
       "id": 8417974,
-      "updated_at": "2026-12-09T15:52:56-05:00",
+      "updated_at": "2026-12-16T13:57:35-05:00",
       "requisition_id": "REQ53257",
       "title": "Support Specialist, Premium (Italian)",
       "company_name": "Airbnb",
@@ -6902,6 +6902,89 @@
       "language": "en",
       "application_deadline": null,
       "raw_title": "Support Specialist, Premium (Italian)",
+      "role_category": "Support Engineer"
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3303487,
+      "location": {
+        "name": "Montreal, Canada"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Remote",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 7417293,
+      "updated_at": "2026-12-16T14:59:22-05:00",
+      "requisition_id": "881",
+      "title": "Support Specialist, Safety",
+      "company_name": "Airbnb",
+      "first_published": "2025-11-25T13:46:49-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Support Specialist, Safety",
+      "role_category": "Support Engineer"
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8491842?gh_jid=8491842",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3680056,
+      "location": {
+        "name": "Gurugram, India"
+      },
+      "metadata": [
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Onsite",
+          "value_type": "single_select"
+        },
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": true,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8491842,
+      "updated_at": "2026-12-16T04:22:08-05:00",
+      "requisition_id": "973",
+      "title": "Support Specialist, Safety",
+      "company_name": "Airbnb",
+      "first_published": "2026-12-16T04:22:08-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "raw_title": "Support Specialist, Safety",
       "role_category": "Support Engineer"
     },
     {
@@ -6940,48 +7023,6 @@
       "title": "Support Specialist, Safety",
       "company_name": "Airbnb",
       "first_published": "2026-05-28T22:35:29-04:00",
-      "language": "en",
-      "application_deadline": null,
-      "raw_title": "Support Specialist, Safety",
-      "role_category": "Support Engineer"
-    },
-    {
-      "absolute_url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "internal_job_id": 3303487,
-      "location": {
-        "name": "Canada"
-      },
-      "metadata": [
-        {
-          "id": 10216612,
-          "name": "Workplace Type",
-          "value": "Remote",
-          "value_type": "single_select"
-        },
-        {
-          "id": 9245691,
-          "name": "Is this job part of ACC?",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 7417293,
-      "updated_at": "2026-12-10T15:35:05-05:00",
-      "requisition_id": "881",
-      "title": "Support Specialist, Safety",
-      "company_name": "Airbnb",
-      "first_published": "2025-11-25T13:46:49-05:00",
       "language": "en",
       "application_deadline": null,
       "raw_title": "Support Specialist, Safety",
