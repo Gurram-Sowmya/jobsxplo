@@ -346,55 +346,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3631730,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5300 - BDR",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Sydney, Australia"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8415455,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Business Development Representative",
-      "company_name": "Cloudflare",
-      "first_published": "2026-11-30T17:36:28-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
       "data_compliance": [
         {
@@ -440,6 +391,55 @@
       "title": "Business Development Representative",
       "company_name": "Cloudflare",
       "first_published": "2026-10-16T09:33:42-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3631730,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5300 - BDR",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Sydney, Australia"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8415455,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Business Development Representative",
+      "company_name": "Cloudflare",
+      "first_published": "2026-11-30T17:36:28-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3688,7 +3688,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981",
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3699,7 +3699,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3626157,
+      "internal_job_id": 3565475,
       "location": {
         "name": "Distributed"
       },
@@ -3714,7 +3714,7 @@
           "id": 8654220,
           "name": "Job Posting Location",
           "value": [
-            "Atlanta, GA"
+            "Minneapolis, MN"
           ],
           "value_type": "multi_select"
         },
@@ -3727,12 +3727,12 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8417981,
+      "id": 8417977,
       "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "24124",
+      "requisition_id": "23395",
       "title": "Enterprise Account Executive",
       "company_name": "Cloudflare",
-      "first_published": "2026-11-25T15:03:54-05:00",
+      "first_published": "2026-11-25T15:02:30-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3786,7 +3786,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3797,7 +3797,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3565475,
+      "internal_job_id": 3626157,
       "location": {
         "name": "Distributed"
       },
@@ -3812,7 +3812,7 @@
           "id": 8654220,
           "name": "Job Posting Location",
           "value": [
-            "Minneapolis, MN"
+            "Atlanta, GA"
           ],
           "value_type": "multi_select"
         },
@@ -3825,12 +3825,12 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8417977,
+      "id": 8417981,
       "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "23395",
+      "requisition_id": "24124",
       "title": "Enterprise Account Executive",
       "company_name": "Cloudflare",
-      "first_published": "2026-11-25T15:02:30-05:00",
+      "first_published": "2026-11-25T15:03:54-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3884,55 +3884,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3599914,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5150 - Field Sales",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Phoenix, AZ"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8417967,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "23928",
-      "title": "Enterprise Account Executive ",
-      "company_name": "Cloudflare",
-      "first_published": "2026-11-25T15:02:19-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970",
       "data_compliance": [
         {
@@ -3978,6 +3929,55 @@
       "title": "Enterprise Account Executive ",
       "company_name": "Cloudflare",
       "first_published": "2026-11-25T15:02:35-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3599914,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5150 - Field Sales",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Phoenix, AZ"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8417967,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": "23928",
+      "title": "Enterprise Account Executive ",
+      "company_name": "Cloudflare",
+      "first_published": "2026-11-25T15:02:19-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4276,6 +4276,55 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3629990,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5430 - Developer GTM",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "London, UK"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Marketing"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8411710,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": "TBH 24634",
+      "title": "Events Manager, Developer Platform",
+      "company_name": "Cloudflare",
+      "first_published": "2026-11-30T05:17:08-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8402416?gh_jid=8402416",
       "data_compliance": [
         {
@@ -4323,55 +4372,6 @@
       "title": "Events Manager, Developer Platform",
       "company_name": "Cloudflare",
       "first_published": "2026-12-01T15:50:24-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3629990,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5430 - Developer GTM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "London, UK"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Marketing"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8411710,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "TBH 24634",
-      "title": "Events Manager, Developer Platform",
-      "company_name": "Cloudflare",
-      "first_published": "2026-11-30T05:17:08-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4890,55 +4890,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8325821?gh_jid=8325821",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3599132,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "4110 - Network & Infrastructure Strategy",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Austin, TX"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Infrastructure"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8325821,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Hardware Systems Engineer",
-      "company_name": "Cloudflare",
-      "first_published": "2026-10-28T11:15:16-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8223480?gh_jid=8223480",
       "data_compliance": [
         {
@@ -4985,6 +4936,55 @@
       "title": "Hardware Systems Engineer",
       "company_name": "Cloudflare",
       "first_published": "2026-09-25T06:16:05-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8325821?gh_jid=8325821",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3599132,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "4110 - Network & Infrastructure Strategy",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Austin, TX"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Infrastructure"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8325821,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Hardware Systems Engineer",
+      "company_name": "Cloudflare",
+      "first_published": "2026-10-28T11:15:16-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6880,55 +6880,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3633514,
-      "location": {
-        "name": "In-Office"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "4100 - Infrastructure Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Bengaluru, India"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Infrastructure"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8418607,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "1061",
-      "title": "Network Engineer",
-      "company_name": "Cloudflare",
-      "first_published": "2026-12-02T01:37:43-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666",
       "data_compliance": [
         {
@@ -6974,6 +6925,55 @@
       "title": "Network Engineer",
       "company_name": "Cloudflare",
       "first_published": "2026-11-25T10:32:49-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3633514,
+      "location": {
+        "name": "In-Office"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "4100 - Infrastructure Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Bengaluru, India"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Infrastructure"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8418607,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": "1061",
+      "title": "Network Engineer",
+      "company_name": "Cloudflare",
+      "first_published": "2026-12-02T01:37:43-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7028,56 +7028,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8311376?gh_jid=8311376",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3593771,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "4100 - Infrastructure Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Singapore",
-            "Sydney, Australia"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Engineering"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8311376,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Network Operations Engineer",
-      "company_name": "Cloudflare",
-      "first_published": "2026-10-28T05:19:35-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8311366?gh_jid=8311366",
       "data_compliance": [
         {
@@ -7124,6 +7074,56 @@
       "title": "Network Operations Engineer",
       "company_name": "Cloudflare",
       "first_published": "2026-10-23T12:10:21-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8311376?gh_jid=8311376",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3593771,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "4100 - Infrastructure Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Singapore",
+            "Sydney, Australia"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Engineering"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8311376,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Network Operations Engineer",
+      "company_name": "Cloudflare",
+      "first_published": "2026-10-28T05:19:35-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -11973,6 +11973,55 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3622477,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5200 - Solution Engineers",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Dubai, UAE"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8392921,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Senior Customer Engineer, Digital Natives",
+      "company_name": "Cloudflare",
+      "first_published": "2026-11-30T07:24:22-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875",
       "data_compliance": [
         {
@@ -12019,55 +12068,6 @@
       "title": "Senior Customer Engineer, Digital Natives",
       "company_name": "Cloudflare",
       "first_published": "2026-12-03T08:29:25-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3622477,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5200 - Solution Engineers",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Dubai, UAE"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8392921,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Senior Customer Engineer, Digital Natives",
-      "company_name": "Cloudflare",
-      "first_published": "2026-11-30T07:24:22-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -13360,55 +13360,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3521211,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5200 - Solution Engineers",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Washington DC, US"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8131833,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "952",
-      "title": "Senior Customer Engineer, Public Sector Federal",
-      "company_name": "Cloudflare",
-      "first_published": "2026-08-18T18:54:33-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/7530475?gh_jid=7530475",
       "data_compliance": [
         {
@@ -13454,6 +13405,55 @@
       "title": "Senior Customer Engineer, Public Sector Federal",
       "company_name": "Cloudflare",
       "first_published": "2026-01-12T13:16:52-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3521211,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5200 - Solution Engineers",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Washington DC, US"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8131833,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": "952",
+      "title": "Senior Customer Engineer, Public Sector Federal",
+      "company_name": "Cloudflare",
+      "first_published": "2026-08-18T18:54:33-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -13603,6 +13603,56 @@
       "title": "Senior Customer Engineer, Singapore",
       "company_name": "Cloudflare",
       "first_published": "2026-12-10T23:32:22-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8495498?gh_jid=8495498",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3680879,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5200 - Solution Engineers",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Chicago, IL",
+            "St. Louis, MO"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8495498,
+      "updated_at": "2026-12-16T17:35:34-05:00",
+      "requisition_id": "1072",
+      "title": "Senior Customer Engineer SLED (Chicago or St Louis) ",
+      "company_name": "Cloudflare",
+      "first_published": "2026-12-16T17:35:09-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15170,7 +15220,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -15181,7 +15231,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3551867,
+      "internal_job_id": 3531896,
       "location": {
         "name": "Hybrid"
       },
@@ -15196,7 +15246,10 @@
           "id": 8654220,
           "name": "Job Posting Location",
           "value": [
-            "Sydney, Australia"
+            "Austin, US",
+            "Denver, CO",
+            "New York, NY",
+            "San Francisco, CA"
           ],
           "value_type": "multi_select"
         },
@@ -15210,12 +15263,62 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8206674,
+      "id": 8385867,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": "23668",
+      "title": "Senior Forward Deployed Engineer",
+      "company_name": "Cloudflare",
+      "first_published": "2026-11-13T11:37:06-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3405295,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5430 - Developer GTM",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Sweden"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Engineering",
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8265704,
       "updated_at": "2026-12-04T14:24:15-05:00",
       "requisition_id": null,
       "title": "Senior Forward Deployed Engineer",
       "company_name": "Cloudflare",
-      "first_published": "2026-09-21T18:04:04-04:00",
+      "first_published": "2026-10-08T16:53:40-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15321,7 +15424,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -15332,7 +15435,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3405295,
+      "internal_job_id": 3551867,
       "location": {
         "name": "Hybrid"
       },
@@ -15347,7 +15450,7 @@
           "id": 8654220,
           "name": "Job Posting Location",
           "value": [
-            "Sweden"
+            "Sydney, Australia"
           ],
           "value_type": "multi_select"
         },
@@ -15361,65 +15464,12 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8265704,
+      "id": 8206674,
       "updated_at": "2026-12-04T14:24:15-05:00",
       "requisition_id": null,
       "title": "Senior Forward Deployed Engineer",
       "company_name": "Cloudflare",
-      "first_published": "2026-10-08T16:53:40-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3531896,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5430 - Developer GTM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Austin, US",
-            "Denver, CO",
-            "New York, NY",
-            "San Francisco, CA"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Engineering",
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8385867,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "23668",
-      "title": "Senior Forward Deployed Engineer",
-      "company_name": "Cloudflare",
-      "first_published": "2026-11-13T11:37:06-05:00",
+      "first_published": "2026-09-21T18:04:04-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -17060,6 +17110,55 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8421243?gh_jid=8421243",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3635450,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5150 - Field Sales",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Spain"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8421243,
+      "updated_at": "2026-12-16T16:29:15-05:00",
+      "requisition_id": null,
+      "title": "Senior Named Account Executive",
+      "company_name": "Cloudflare",
+      "first_published": "2026-12-16T16:11:32-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8379711?gh_jid=8379711",
       "data_compliance": [
         {
@@ -17109,55 +17208,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8275432?gh_jid=8275432",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3580375,
-      "location": {
-        "name": "Distributed"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5100 - Mid Market",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Atlanta, GA"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8275432,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Senior Named Account Executive (AI & Digital Natives)",
-      "company_name": "Cloudflare",
-      "first_published": "2026-10-13T17:29:25-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141",
       "data_compliance": [
         {
@@ -17203,6 +17253,55 @@
       "title": "Senior Named Account Executive (AI & Digital Natives)",
       "company_name": "Cloudflare",
       "first_published": "2026-07-27T13:27:44-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8275432?gh_jid=8275432",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3580375,
+      "location": {
+        "name": "Distributed"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5100 - Mid Market",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Atlanta, GA"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8275432,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Senior Named Account Executive (AI & Digital Natives)",
+      "company_name": "Cloudflare",
+      "first_published": "2026-10-13T17:29:25-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -18338,55 +18437,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8211796?gh_jid=8211796",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3553887,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5150 - Field Sales",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Phoenix, AZ"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8211796,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "GTM_2027Plan_AMER US NMD W SW#24884",
-      "title": "Senior Named Account Executive- Phoenix",
-      "company_name": "Cloudflare",
-      "first_published": "2026-09-21T15:35:56-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8372428?gh_jid=8372428",
       "data_compliance": [
         {
@@ -18633,6 +18683,56 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8446083?gh_jid=8446083",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3652454,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "4100 - Infrastructure Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Sydney, Australia"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Engineering",
+            "Infrastructure"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8446083,
+      "updated_at": "2026-12-04T21:51:43-05:00",
+      "requisition_id": null,
+      "title": "Senior Network Engineer",
+      "company_name": "Cloudflare",
+      "first_published": "2026-12-04T21:51:43-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/7992903?gh_jid=7992903",
       "data_compliance": [
         {
@@ -18680,56 +18780,6 @@
       "title": "Senior Network Engineer",
       "company_name": "Cloudflare",
       "first_published": "2026-06-11T10:29:45-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8446083?gh_jid=8446083",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3652454,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "4100 - Infrastructure Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Sydney, Australia"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Engineering",
-            "Infrastructure"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8446083,
-      "updated_at": "2026-12-04T21:51:43-05:00",
-      "requisition_id": null,
-      "title": "Senior Network Engineer",
-      "company_name": "Cloudflare",
-      "first_published": "2026-12-04T21:51:43-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -22734,55 +22784,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/7774534?gh_jid=7774534",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3404202,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5100 - Mid Market",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "London, UK"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7774534,
-      "updated_at": "2026-12-16T00:02:47-05:00",
-      "requisition_id": null,
-      "title": "Senior Territory Account Executive",
-      "company_name": "Cloudflare",
-      "first_published": "2026-04-21T08:25:20-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8358480?gh_jid=8358480",
       "data_compliance": [
         {
@@ -22828,6 +22829,55 @@
       "title": "Senior Territory Account Executive",
       "company_name": "Cloudflare",
       "first_published": "2026-11-11T08:25:21-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/7774534?gh_jid=7774534",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3404202,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5100 - Mid Market",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "London, UK"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7774534,
+      "updated_at": "2026-12-16T00:02:47-05:00",
+      "requisition_id": null,
+      "title": "Senior Territory Account Executive",
+      "company_name": "Cloudflare",
+      "first_published": "2026-04-21T08:25:20-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -23173,6 +23223,55 @@
       "title": "Senior Territory Account Executive-Detroit OR Grand Rapids, MI",
       "company_name": "Cloudflare",
       "first_published": "2026-11-11T10:00:02-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8491073?gh_jid=8491073",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3679959,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5100 - Mid Market",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Miami, FL"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8491073,
+      "updated_at": "2026-12-16T20:52:28-05:00",
+      "requisition_id": "GTM_AMER US TERR E SE#25511",
+      "title": "Senior Territory Account Executive (Florida)",
+      "company_name": "Cloudflare",
+      "first_published": "2026-12-16T20:52:28-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -24641,7 +24740,9 @@
           "id": 8654220,
           "name": "Job Posting Location",
           "value": [
-            "Austin, TX"
+            "Austin, TX",
+            "New York, NY",
+            "San Francisco, CA"
           ],
           "value_type": "multi_select"
         },
@@ -24655,7 +24756,7 @@
         }
       ],
       "id": 8248635,
-      "updated_at": "2026-12-04T14:24:15-05:00",
+      "updated_at": "2026-12-16T16:45:41-05:00",
       "requisition_id": null,
       "title": "Software Engineer, Mobile SDK",
       "company_name": "Cloudflare",
@@ -25178,6 +25279,55 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3616662,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5430 - Developer GTM",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "London, UK"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8376042,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Strategic Account Director, Developer Platform",
+      "company_name": "Cloudflare",
+      "first_published": "2026-11-26T08:45:44-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8375925?gh_jid=8375925",
       "data_compliance": [
         {
@@ -25226,55 +25376,6 @@
       "title": "Strategic Account Director, Developer Platform",
       "company_name": "Cloudflare",
       "first_published": "2026-11-18T12:27:46-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3616662,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5430 - Developer GTM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "London, UK"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8376042,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Strategic Account Director, Developer Platform",
-      "company_name": "Cloudflare",
-      "first_published": "2026-11-26T08:45:44-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -26134,55 +26235,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8220734?gh_jid=8220734",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3557902,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5240 - TAM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Washington DC, US"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Customer Support"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8220734,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Technical Account Manager",
-      "company_name": "Cloudflare",
-      "first_published": "2026-09-28T12:17:26-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8395178?gh_jid=8395178",
       "data_compliance": [
         {
@@ -26229,6 +26281,55 @@
       "title": "Technical Account Manager",
       "company_name": "Cloudflare",
       "first_published": "2026-11-17T20:44:58-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8220734?gh_jid=8220734",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3557902,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5240 - TAM",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Washington DC, US"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Customer Support"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8220734,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Technical Account Manager",
+      "company_name": "Cloudflare",
+      "first_published": "2026-09-28T12:17:26-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -26388,57 +26489,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8330121?gh_jid=8330121",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3600744,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5700 - Customer Support",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Singapore",
-            "Sydney, Australia",
-            "Tokyo, Japan"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Customer Support"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8330121,
-      "updated_at": "2026-12-08T21:26:17-05:00",
-      "requisition_id": null,
-      "title": "Technical Support Engineer - Developer Platform",
-      "company_name": "Cloudflare",
-      "first_published": "2026-10-30T04:26:30-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8245501?gh_jid=8245501",
       "data_compliance": [
         {
@@ -26533,56 +26583,6 @@
       "title": "Technical Support Engineer, Developer Platform",
       "company_name": "Cloudflare",
       "first_published": "2026-10-29T13:31:12-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3561462,
-      "location": {
-        "name": "In-Office"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5700 - Customer Support",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Singapore",
-            "Tokyo, Japan"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Customer Support"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8229998,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": null,
-      "title": "Technical Support Engineer, Zero Trust",
-      "company_name": "Cloudflare",
-      "first_published": "2026-09-27T22:53:15-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -26685,6 +26685,56 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3561462,
+      "location": {
+        "name": "In-Office"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5700 - Customer Support",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Singapore",
+            "Tokyo, Japan"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Customer Support"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8229998,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": null,
+      "title": "Technical Support Engineer, Zero Trust",
+      "company_name": "Cloudflare",
+      "first_published": "2026-09-27T22:53:15-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8438792?gh_jid=8438792",
       "data_compliance": [
         {
@@ -26734,55 +26784,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3618745,
-      "location": {
-        "name": "Hybrid"
-      },
-      "metadata": [
-        {
-          "id": 825338,
-          "name": "Cost Center",
-          "value": "5100 - Mid Market",
-          "value_type": "single_select"
-        },
-        {
-          "id": 8654220,
-          "name": "Job Posting Location",
-          "value": [
-            "Mexico"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 46546702,
-          "name": "Career Site Department",
-          "value": [
-            "Sales"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8384276,
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "requisition_id": "1036",
-      "title": "Territory Account Executive",
-      "company_name": "Cloudflare",
-      "first_published": "2026-11-13T14:29:44-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271",
       "data_compliance": [
         {
@@ -26828,6 +26829,55 @@
       "title": "Territory Account Executive",
       "company_name": "Cloudflare",
       "first_published": "2026-08-10T11:37:43-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3618745,
+      "location": {
+        "name": "Hybrid"
+      },
+      "metadata": [
+        {
+          "id": 825338,
+          "name": "Cost Center",
+          "value": "5100 - Mid Market",
+          "value_type": "single_select"
+        },
+        {
+          "id": 8654220,
+          "name": "Job Posting Location",
+          "value": [
+            "Mexico"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 46546702,
+          "name": "Career Site Department",
+          "value": [
+            "Sales"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8384276,
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "requisition_id": "1036",
+      "title": "Territory Account Executive",
+      "company_name": "Cloudflare",
+      "first_published": "2026-11-13T14:29:44-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -26972,7 +27022,7 @@
         }
       ],
       "id": 8419482,
-      "updated_at": "2026-12-15T12:46:35-05:00",
+      "updated_at": "2026-12-16T16:33:13-05:00",
       "requisition_id": null,
       "title": "Territory Account Executive, Digital Native",
       "company_name": "Cloudflare",
@@ -27837,6 +27887,6 @@
     }
   ],
   "meta": {
-    "total": 556
+    "total": 557
   }
 }

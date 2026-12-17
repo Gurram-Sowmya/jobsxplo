@@ -1977,6 +1977,32 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/6291572004?gh_jid=6291572004",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5252035004,
+      "location": {
+        "name": "New York, NY \u2022 United States"
+      },
+      "metadata": null,
+      "id": 6291572004,
+      "updated_at": "2026-12-16T16:17:31-05:00",
+      "requisition_id": "2788",
+      "title": "Manager, Sales - Figma Weave (New York, United States)",
+      "company_name": "Figma",
+      "first_published": "2026-12-16T16:17:31-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
       "data_compliance": [
         {
@@ -2003,32 +2029,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5197829004,
-      "location": {
-        "name": "San Francisco, CA \u2022 New York, NY \u2022 United States"
-      },
-      "metadata": null,
-      "id": 6138981004,
-      "updated_at": "2026-10-27T13:40:12-04:00",
-      "requisition_id": "2510",
-      "title": "Manager, Software Engineering - AI Infrastructure",
-      "company_name": "Figma",
-      "first_published": "2026-10-19T19:44:50-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/figma/jobs/5807963004?gh_jid=5807963004",
       "data_compliance": [
         {
@@ -2051,6 +2051,32 @@
       "title": "Manager, Software Engineering - AI Observability",
       "company_name": "Figma",
       "first_published": "2026-02-27T16:31:36-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5197829004,
+      "location": {
+        "name": "San Francisco, CA \u2022 New York, NY \u2022 United States"
+      },
+      "metadata": null,
+      "id": 6138981004,
+      "updated_at": "2026-12-16T19:28:26-05:00",
+      "requisition_id": "2510",
+      "title": "Manager, Software Engineering - AI Platform",
+      "company_name": "Figma",
+      "first_published": "2026-10-19T19:44:50-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3733,11 +3759,11 @@
       ],
       "internal_job_id": 5233404004,
       "location": {
-        "name": "San Francisco, CA \u2022 United States"
+        "name": "San Francisco, CA \u2022 New York, NY \u2022 United States"
       },
       "metadata": null,
       "id": 6237654004,
-      "updated_at": "2026-11-02T11:26:11-05:00",
+      "updated_at": "2026-12-16T19:15:56-05:00",
       "requisition_id": "2693",
       "title": "Solutions Consultant, Mid-Market",
       "company_name": "Figma",
@@ -3981,6 +4007,6 @@
     }
   ],
   "meta": {
-    "total": 153
+    "total": 154
   }
 }
