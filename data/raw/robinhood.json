@@ -1131,39 +1131,6 @@
       "application_deadline": "2027-02-11T18:17:34-05:00"
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8436046?t=gh_src=&gh_jid=8436046",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3645266,
-      "location": {
-        "name": "Westlake, TX"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "CUSTOMER EXPERIENCE",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8436046,
-      "updated_at": "2026-12-21T14:49:57-05:00",
-      "requisition_id": "JR110002",
-      "title": "Customer Experience Manager, Brokerage Services",
-      "company_name": "Robinhood",
-      "first_published": "2026-12-09T11:29:38-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634",
       "data_compliance": [
         {
@@ -1195,6 +1162,39 @@
       "first_published": "2026-12-09T11:29:43-05:00",
       "language": "en",
       "application_deadline": "2027-02-12T11:29:43-05:00"
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8436046?t=gh_src=&gh_jid=8436046",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3645266,
+      "location": {
+        "name": "Westlake, TX"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "CUSTOMER EXPERIENCE",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8436046,
+      "updated_at": "2026-12-21T14:49:57-05:00",
+      "requisition_id": "JR110002",
+      "title": "Customer Experience Manager, Brokerage Services",
+      "company_name": "Robinhood",
+      "first_published": "2026-12-09T11:29:38-05:00",
+      "language": "en",
+      "application_deadline": null
     },
     {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331",
@@ -2283,7 +2283,7 @@
         }
       ],
       "id": 8521259,
-      "updated_at": "2026-12-29T15:53:40-05:00",
+      "updated_at": "2026-12-31T03:04:55-05:00",
       "requisition_id": "JR110360",
       "title": "Insider Threat Investigator",
       "company_name": "Robinhood",
@@ -4766,7 +4766,7 @@
         }
       ],
       "id": 8521264,
-      "updated_at": "2026-12-30T11:35:02-05:00",
+      "updated_at": "2026-12-31T03:04:57-05:00",
       "requisition_id": "JR110364",
       "title": "Senior Security Engineer, Insider Trust",
       "company_name": "Robinhood",
@@ -4808,39 +4808,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3675122,
-      "location": {
-        "name": "Menlo Park, CA"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "SOFTWARE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8477118,
-      "updated_at": "2026-12-17T12:01:33-05:00",
-      "requisition_id": "2015",
-      "title": "Senior Software Engineer",
-      "company_name": "Robinhood",
-      "first_published": "2026-12-14T15:09:00-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8469647?t=gh_src=&gh_jid=8469647",
       "data_compliance": [
         {
@@ -4870,6 +4837,39 @@
       "title": "Senior Software Engineer",
       "company_name": "Robinhood",
       "first_published": "2026-12-09T13:52:18-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3675122,
+      "location": {
+        "name": "Menlo Park, CA"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "SOFTWARE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8477118,
+      "updated_at": "2026-12-17T12:01:33-05:00",
+      "requisition_id": "2015",
+      "title": "Senior Software Engineer",
+      "company_name": "Robinhood",
+      "first_published": "2026-12-14T15:09:00-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5204,39 +5204,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3572524,
-      "location": {
-        "name": "Menlo Park, CA; New York, NY"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "SOFTWARE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8255840,
-      "updated_at": "2026-11-09T09:45:20-05:00",
-      "requisition_id": "1951",
-      "title": "Senior Software Engineer, Web3 Backend",
-      "company_name": "Robinhood",
-      "first_published": "2026-10-07T06:10:49-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842",
       "data_compliance": [
         {
@@ -5266,6 +5233,39 @@
       "title": "Senior Software Engineer, Web3 Backend",
       "company_name": "Robinhood",
       "first_published": "2026-10-08T14:04:14-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3572524,
+      "location": {
+        "name": "Menlo Park, CA; New York, NY"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "SOFTWARE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8255840,
+      "updated_at": "2026-11-09T09:45:20-05:00",
+      "requisition_id": "1951",
+      "title": "Senior Software Engineer, Web3 Backend",
+      "company_name": "Robinhood",
+      "first_published": "2026-10-07T06:10:49-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5600,7 +5600,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126",
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -5611,7 +5611,7 @@
           "demographic_data_consent_applies": true
         }
       ],
-      "internal_job_id": 3675125,
+      "internal_job_id": 3675118,
       "location": {
         "name": "New York, NY"
       },
@@ -5623,12 +5623,45 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8477126,
-      "updated_at": "2026-12-17T11:57:11-05:00",
-      "requisition_id": "2017",
+      "id": 8477099,
+      "updated_at": "2026-12-17T11:56:52-05:00",
+      "requisition_id": "2014",
       "title": "Software Engineer",
       "company_name": "Robinhood",
-      "first_published": "2026-12-14T15:20:51-05:00",
+      "first_published": "2026-12-14T15:05:15-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3675128,
+      "location": {
+        "name": "Menlo Park, CA"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "SOFTWARE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8477132,
+      "updated_at": "2026-12-17T11:58:47-05:00",
+      "requisition_id": "2018",
+      "title": "Software Engineer",
+      "company_name": "Robinhood",
+      "first_published": "2026-12-14T15:23:24-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5699,7 +5732,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099",
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -5710,7 +5743,7 @@
           "demographic_data_consent_applies": true
         }
       ],
-      "internal_job_id": 3675118,
+      "internal_job_id": 3675125,
       "location": {
         "name": "New York, NY"
       },
@@ -5722,78 +5755,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8477099,
-      "updated_at": "2026-12-17T11:56:52-05:00",
-      "requisition_id": "2014",
+      "id": 8477126,
+      "updated_at": "2026-12-17T11:57:11-05:00",
+      "requisition_id": "2017",
       "title": "Software Engineer",
       "company_name": "Robinhood",
-      "first_published": "2026-12-14T15:05:15-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3675128,
-      "location": {
-        "name": "Menlo Park, CA"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "SOFTWARE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8477132,
-      "updated_at": "2026-12-17T11:58:47-05:00",
-      "requisition_id": "2018",
-      "title": "Software Engineer",
-      "company_name": "Robinhood",
-      "first_published": "2026-12-14T15:23:24-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3670940,
-      "location": {
-        "name": "Menlo Park, CA"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "SOFTWARE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8469399,
-      "updated_at": "2026-12-17T11:57:47-05:00",
-      "requisition_id": "1996",
-      "title": "Software Engineer ",
-      "company_name": "Robinhood",
-      "first_published": "2026-12-09T13:24:08-05:00",
+      "first_published": "2026-12-14T15:20:51-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5860,6 +5827,39 @@
       "title": "Software Engineer ",
       "company_name": "Robinhood",
       "first_published": "2026-12-09T13:22:50-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3670940,
+      "location": {
+        "name": "Menlo Park, CA"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "SOFTWARE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8469399,
+      "updated_at": "2026-12-17T11:57:47-05:00",
+      "requisition_id": "1996",
+      "title": "Software Engineer ",
+      "company_name": "Robinhood",
+      "first_published": "2026-12-09T13:24:08-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6690,39 +6690,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3542430,
-      "location": {
-        "name": "Ljubljana, Slovenia"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "INFRASTRUCTURE ENGINEERING",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8278312,
-      "updated_at": "2026-12-27T04:30:00-05:00",
-      "requisition_id": "JR109440",
-      "title": "Staff Software Engineer, Exchange Platform",
-      "company_name": "Robinhood",
-      "first_published": "2026-10-22T03:41:43-04:00",
-      "language": "en",
-      "application_deadline": "2027-03-02T04:30:00-05:00"
-    },
-    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8186166?t=gh_src=&gh_jid=8186166",
       "data_compliance": [
         {
@@ -6754,6 +6721,39 @@
       "first_published": "2026-10-09T10:55:03-04:00",
       "language": "en",
       "application_deadline": "2027-02-17T11:15:00-05:00"
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3542430,
+      "location": {
+        "name": "Ljubljana, Slovenia"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "INFRASTRUCTURE ENGINEERING",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8278312,
+      "updated_at": "2026-12-27T04:30:00-05:00",
+      "requisition_id": "JR109440",
+      "title": "Staff Software Engineer, Exchange Platform",
+      "company_name": "Robinhood",
+      "first_published": "2026-10-22T03:41:43-04:00",
+      "language": "en",
+      "application_deadline": "2027-03-02T04:30:00-05:00"
     },
     {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8412800?t=gh_src=&gh_jid=8412800",
@@ -7020,6 +7020,39 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3689483,
+      "location": {
+        "name": "Menlo Park, CA"
+      },
+      "metadata": [
+        {
+          "id": 4288026,
+          "name": "Careers Page Bucket",
+          "value": "SECURITY & ENTERPRISE TECHNOLOGY",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8521254,
+      "updated_at": "2026-12-31T03:04:50-05:00",
+      "requisition_id": "JR110357",
+      "title": "Support Engineer",
+      "company_name": "Robinhood",
+      "first_published": "2026-12-29T13:17:48-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950",
       "data_compliance": [
         {
@@ -7049,39 +7082,6 @@
       "title": "Support Engineer",
       "company_name": "Robinhood",
       "first_published": "2026-12-18T17:04:02-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3689483,
-      "location": {
-        "name": "Menlo Park, CA"
-      },
-      "metadata": [
-        {
-          "id": 4288026,
-          "name": "Careers Page Bucket",
-          "value": "SECURITY & ENTERPRISE TECHNOLOGY",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8521254,
-      "updated_at": "2026-12-29T13:17:48-05:00",
-      "requisition_id": "JR110357",
-      "title": "Support Engineer",
-      "company_name": "Robinhood",
-      "first_published": "2026-12-29T13:17:48-05:00",
       "language": "en",
       "application_deadline": null
     },
